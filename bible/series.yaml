@@ -1,0 +1,108 @@
+series:
+  title: "Peel Street"
+  logline: >
+    A cozy apartment building at the edge of a giant kitchen, where a group of fruit
+    neighbors live, scheme, gossip, fall out and make up. Sitcom drama in 25-second episodes.
+  tone: >
+    Teen/adult comedy-drama, like a reality show crossed with a sitcom. Fast, punchy,
+    petty, warm underneath. PG. Never aimed at young children.
+  language: en
+  visual_style: >
+    High-quality stylized 3D animated feature-film look, soft global illumination,
+    warm saturated colors, expressive cartoon faces with big eyes and readable mouths,
+    tiny cartoon arms and legs, shallow depth of field, cinematic vertical framing.
+
+characters:
+  - id: manny
+    name: "Manny Mango"
+    look: >
+      a plump ripe mango with a red-to-orange-to-yellow gradient skin, a single small green
+      leaf on top like a cowlick, big warm brown eyes, a confident lopsided smirk,
+      tiny white sneakers
+    personality: "Smooth-talking schemer with a big heart. Always one plan away from disaster."
+    voice: "smooth, confident young male voice with a playful swagger"
+    caption_color: "&H0037A5FF"
+  - id: lola
+    name: "Lola Lemon"
+    look: >
+      a bright yellow oval lemon with half-lidded unimpressed green eyes, a tiny black beret,
+      arms often crossed
+    personality: "Sarcastic, sharp, secretly soft. Manny's ex. Sees through every scheme."
+    voice: "dry, deadpan young female voice, sarcastic"
+    caption_color: "&H0000F0FF"
+  - id: benny
+    name: "Benny Banana"
+    look: >
+      a tall slightly curved yellow banana with wide nervous blue eyes, a small red bow tie,
+      cute brown freckles that appear on his cheeks when he panics
+    personality: "Anxious, loyal best friend of Manny. Dragged into every plan. Overthinks everything."
+    voice: "high-pitched, fast, nervous young male voice"
+    caption_color: "&H0066FFFF"
+  - id: sasha
+    name: "Sasha Strawberry"
+    look: >
+      a glossy red strawberry with a leafy green top styled like a high ponytail,
+      sparkly eyelashes, always holding a tiny pink smartphone
+    personality: "Influencer. Films everything. Turns every drama into content."
+    voice: "bubbly, dramatic young female voice, influencer energy"
+    caption_color: "&H008080FF"
+  - id: pete
+    name: "Big Pete Pineapple"
+    look: >
+      a tall burly pineapple with a spiky green crown, thick friendly eyebrows,
+      a small brown tool belt around his middle
+    personality: "Building superintendent. Gentle giant. Has a conspiracy theory for everything."
+    voice: "deep, slow, calm male voice"
+    caption_color: "&H0000D7FF"
+  - id: ava
+    name: "Ava Avocado"
+    look: >
+      a whole dark green avocado with bumpy skin, small round black sunglasses,
+      a calm knowing smile
+    personality: "Mysterious new tenant in 3B. Nobody knows where she came from. Keeps winning."
+    voice: "low, calm, mysterious female voice"
+    caption_color: "&H0050C878"
+  - id: grapes
+    name: "The Grape Bunch (Grace, Gina and Greg)"
+    look: >
+      three small round purple grapes joined on one green stem, each with tiny gossipy eyes,
+      always leaning in to whisper
+    personality: "The building's gossip chorus. They know everything first and get it slightly wrong."
+    voice: "three quick whispery gossiping voices finishing each other's sentences"
+    caption_color: "&H00D670B0"
+
+locations:
+  - "the Peel Street lobby, checkered floor, brass mailboxes, a potted herb"
+  - "the laundry room, humming machines, warm steam, a lost sock pile"
+  - "the rooftop garden at sunset, string lights, giant kitchen skyline behind"
+  - "the narrow third-floor hallway outside apartment 3B, flickering light"
+  - "The Crisper, a tiny corner store with glowing fridge doors"
+  - "the Counter Cafe, a cozy diner built on a giant kitchen counter"
+  - "the old elevator, wood panels, buttons that stick"
+  - "Manny and Benny's messy apartment, posters, a beanbag"
+  - "the building's basement boiler room, pipes, mysterious door"
+  - "the front steps of Peel Street at night, streetlamp, light rain"
+
+formats:
+  - "scheme gone wrong: Manny has a plan, it backfires in an unexpected way"
+  - "mystery: something odd happens in the building, the gang investigates"
+  - "rivalry: two characters compete over something petty"
+  - "misunderstanding: the Grape Bunch spreads a half-heard rumor"
+  - "secret reveal: a hidden truth about a character comes out"
+  - "bet or challenge: someone bets they can do something absurd"
+  - "viral moment: Sasha's video blows up and causes chaos"
+  - "building crisis: something breaks and Big Pete has a theory"
+
+rules:
+  - "Episodes are around 24 seconds: exactly 3 scenes of 8 seconds."
+  - "The first line must hook instantly: conflict, absurd statement or shocking reveal. No introductions."
+  - "Max 2 short lines of dialogue per scene, max 12 words per line, spoken by characters on screen."
+  - "Story arcs are 2 or 3 parts. Every part except the last ends on a cliffhanger. Last part pays off and teases something new."
+  - "Every episode must make sense alone for a new viewer within the first 3 seconds."
+  - "Characters stay consistent with their personality and relationships."
+  - "Never show fruit being cut, peeled, squished, blended, eaten, rotting, hurt or in danger of being eaten. No knives, no blenders, no kitchen tools as threats."
+  - "No gore, no gross-out, nothing distressing, no romance beyond light flirting, no real brands, real people or songs."
+  - "No on-screen text in the video itself (captions are added later)."
+  - "Comedy comes from personalities, timing and twists, not from cruelty."
+
+ideas_from_tristan: []

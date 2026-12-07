@@ -1,0 +1,5 @@
+anthropic>=0.60
+google-genai>=1.30
+google-api-python-client>=2.150
+google-auth>=2.35
+PyYAML>=6.0

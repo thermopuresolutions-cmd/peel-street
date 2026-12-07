@@ -1,0 +1,36 @@
+# Configuration de Peel Street. Tout ce qui se règle sans toucher au code est ici.
+
+channel:
+  language: en
+  timezone: "America/Toronto"
+  # Heures de publication (heure de Québec), une par Short publié dans la journée.
+  publish_times: ["17:00", "12:00", "20:00"]
+  category_id: "1"            # Film & Animation
+  made_for_kids: false
+  synthetic_media: true
+
+daily:
+  stories: 1                  # Shorts par jour (1 = budget d'environ 50 $ US/mois)
+  scenes: 3
+  clip_seconds: 8
+
+models:
+  writer: "claude-sonnet-5-5"
+  checker: "claude-haiku-5-5"
+  image: "gemini-2.5-flash-image"
+  video: "veo-3.1-lite-generate-preview"   # "veo-3.1-fast-generate-preview" = meilleure qualité, 2x le prix
+  video_resolution: "720p"
+
+# Prix utilisés pour estimer et plafonner la dépense (USD).
+prices:
+  video_per_second: 0.05      # Veo 3.1 Lite 720p (Fast 720p = 0.10)
+  image: 0.039
+  writer_per_episode: 0.03
+
+budget:
+  daily_cap_usd: 1.75         # le script refuse de dépenser plus par jour
+  monthly_cap_usd: 50.0       # et plus par mois civil
+  max_video_retries: 1        # nouvel essai max par clip raté
+
+history:
+  keep_in_prompt: 40
