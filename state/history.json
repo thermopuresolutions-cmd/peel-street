@@ -79,5 +79,102 @@
     "date": "2026-12-06",
     "video_id": "AXvFpvwfsc4",
     "note": "old cute style, arc abandoned"
+  },
+  {
+    "arc_id": "benny-takeover-showroom",
+    "arc_title": "The Delivery Guy Who Bought Everything",
+    "part": 1,
+    "parts_total": 3,
+    "format": "rags to riches: the underdog suddenly reveals power or money",
+    "title": "The Delivery Guy Just Bought Manny's Entire Life (Part 1)",
+    "description": "Broke delivery guy Benny walks into a showroom and tells millionaire Manny he owns the place. But who really funded him? Do you trust Lola, or is Benny playing them both?",
+    "hashtags": [
+      "#shorts",
+      "#peelstreet",
+      "#ragstoriches",
+      "#drama",
+      "#plottwist",
+      "#animation"
+    ],
+    "summary": "Benny Banana, the broke delivery guy, interrupts Manny buying a sports car and reveals he now owns the dealership and Manny's debt. Then Lola steps out of the shadows and shows she secretly funded the whole thing, which clearly worries Benny.",
+    "next_part_hook": "What is Lola's real plan for Manny, and why is Benny suddenly scared of the woman who gave him the money?",
+    "scenes": [
+      {
+        "location": "a car dealership showroom with sports cars",
+        "characters": [
+          "manny",
+          "benny"
+        ],
+        "visual": "Wide shot of a glossy showroom. Manny, grinning and arrogant, holds up the keys to a red sports car while a salesman fawns. The doors swing open and Benny walks in wearing his delivery uniform and cap, calm and steady, for the first time not nervous. Slow push-in on Benny's face as Manny's smirk wavers.",
+        "dialogue": [
+          {
+            "speaker": "benny",
+            "line": "Put the keys down, Manny. I own this building now."
+          },
+          {
+            "speaker": "manny",
+            "line": "You deliver packages, Benny. Is this a joke?"
+          }
+        ]
+      },
+      {
+        "location": "a car dealership showroom with sports cars",
+        "characters": [
+          "benny",
+          "manny"
+        ],
+        "visual": "The dealership manager rushes over and bows slightly, handing Benny a leather folder of documents. Benny opens it and slides a signed deed toward Manny. Close-up of Manny's eyes widening, sweat on his mango forehead. Camera whips between the two men.",
+        "dialogue": [
+          {
+            "speaker": "benny",
+            "line": "The transfer cleared an hour ago. Even your car is mine."
+          },
+          {
+            "speaker": "manny",
+            "line": "Impossible. You can't afford a sandwich without coupons!"
+          }
+        ]
+      },
+      {
+        "location": "a car dealership showroom with sports cars",
+        "characters": [
+          "benny",
+          "manny"
+        ],
+        "visual": "Benny steps closer, a quiet smile spreading. He pulls out a second folder stamped with Pete's pineapple-crown emblem. Manny's confident posture collapses as he stares at it. Dramatic low-angle shot of Benny towering over him, showroom lights reflecting on the polished cars.",
+        "dialogue": [
+          {
+            "speaker": "benny",
+            "line": "This morning I bought your debt from Pete. All of it."
+          },
+          {
+            "speaker": "manny",
+            "line": "Nobody is that smart. Who is paying for this?"
+          }
+        ]
+      },
+      {
+        "location": "a car dealership showroom with sports cars",
+        "characters": [
+          "lola",
+          "benny",
+          "manny"
+        ],
+        "visual": "Click of high heels. Lola steps out from behind a sports car in her white blazer, holding a signed contract and wearing an ice-cold smile. Manny freezes in shock. Benny glances at her, suddenly nervous and gripping his cap. Slow dramatic zoom on Lola's glossy lips as the lights flicker.",
+        "dialogue": [
+          {
+            "speaker": "lola",
+            "line": "I did, darling. Welcome to my revenge."
+          },
+          {
+            "speaker": "benny",
+            "line": "Lola, you promised he'd only lose the car!"
+          }
+        ]
+      }
+    ],
+    "video_file": "outputs/2026-12-07-1/short.mp4",
+    "date": "2026-12-07",
+    "video_id": "sVsU2K48XrE"
   }
 ]
