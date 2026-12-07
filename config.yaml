@@ -10,26 +10,26 @@ channel:
   synthetic_media: true
 
 daily:
-  stories: 1                  # Shorts par jour (1 = budget d'environ 50 $ US/mois)
+  stories: 1                  # Shorts par jour (1 = environ 37 $ US/mois)
   scenes: 3
-  clip_seconds: 8
+  clip_seconds: 6             # Veo 3.1 Lite accepte 4, 6 ou 8 s
 
-models:
-  writer: "claude-sonnet-5-5"
-  checker: "claude-haiku-5-5"
-  image: "gemini-2.5-flash-image"
-  video: "veo-3.1-lite-generate-preview"   # "veo-3.1-fast-generate-preview" = meilleure qualité, 2x le prix
+models:   # tout passe par OpenRouter (une seule cle)
+  writer: "anthropic/claude-sonnet-5.5"
+  checker: "anthropic/claude-haiku-5.5"
+  image: "google/gemini-2.5-flash-image"
+  video: "google/veo-3.1-lite"     # "google/veo-3.1-fast" = meilleure qualite, 2x le prix
   video_resolution: "720p"
 
 # Prix utilisés pour estimer et plafonner la dépense (USD).
 prices:
-  video_per_second: 0.05      # Veo 3.1 Lite 720p (Fast 720p = 0.10)
+  video_per_second: 0.05      # Veo 3.1 Lite 720p avec audio
   image: 0.039
   writer_per_episode: 0.03
 
 budget:
   daily_cap_usd: 1.75         # le script refuse de dépenser plus par jour
-  monthly_cap_usd: 50.0       # et plus par mois civil
+  monthly_cap_usd: 40.0       # et plus par mois civil
   max_video_retries: 1        # nouvel essai max par clip raté
 
 history:

@@ -5,7 +5,7 @@ import json
 
 import yaml
 
-from .common import extract_json, log, require_env
+from .common import extract_json, log
 
 EPISODE_SCHEMA = """{
   "arc_id": "short-kebab-id, reuse the open arc's id when continuing",
@@ -29,20 +29,10 @@ EPISODE_SCHEMA = """{
 }"""
 
 
-def _client():
-    import anthropic
-
-    return anthropic.Anthropic(api_key=require_env("ANTHROPIC_API_KEY"))
-
-
 def _ask(model: str, system: str, user: str, max_tokens: int = 3000) -> str:
-    msg = _client().messages.create(
-        model=model,
-        max_tokens=max_tokens,
-        system=system,
-        messages=[{"role": "user", "content": user}],
-    )
-    return "".join(getattr(b, "text", "") for b in msg.content)
+    from . import openrouter
+
+    return openrouter.chat(model, system, user, max_tokens)
 
 
 def open_arc(history: list) -> dict | None:

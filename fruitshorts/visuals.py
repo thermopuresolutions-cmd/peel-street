@@ -1,49 +1,15 @@
-"""Character sheets, keyframes (Gemini image) and animated clips (Veo)."""
+"""Character sheets, keyframes and animated clips (all through OpenRouter)."""
 from __future__ import annotations
 
-import time
 from pathlib import Path
 
-from .common import CHAR_DIR, characters_by_id, log, require_env
+from . import openrouter
+from .common import CHAR_DIR, characters_by_id, log
 
-NEGATIVE = (
-    "text, subtitles, captions, letters, watermark, logo, knife, blade, blender, cutting, slicing, peeling, "
-    "squished fruit, juice splatter, rotten fruit, gore, humans, human hands"
+STYLE_GUARD = (
+    " No on-screen text, no subtitles, no logos, no humans or human hands. "
+    "No knives, blenders, cutting, peeling, squishing or eating of fruit."
 )
-
-_client_cache = None
-
-
-def client():
-    global _client_cache
-    if _client_cache is None:
-        from google import genai
-
-        _client_cache = genai.Client(api_key=require_env("GEMINI_API_KEY"))
-    return _client_cache
-
-
-def _image_from_response(resp) -> bytes:
-    for cand in getattr(resp, "candidates", None) or []:
-        for part in getattr(cand.content, "parts", None) or []:
-            data = getattr(getattr(part, "inline_data", None), "data", None)
-            if data:
-                return data
-    raise RuntimeError("The image model returned no image")
-
-
-def _generate_image(cfg: dict, parts: list, aspect: str) -> bytes:
-    from google.genai import types
-
-    resp = client().models.generate_content(
-        model=cfg["models"]["image"],
-        contents=parts,
-        config=types.GenerateContentConfig(
-            response_modalities=["IMAGE"],
-            image_config=types.ImageConfig(aspect_ratio=aspect),
-        ),
-    )
-    return _image_from_response(resp)
 
 
 def ensure_character_sheets(bible: dict, cfg: dict, budget) -> None:
@@ -56,36 +22,25 @@ def ensure_character_sheets(bible: dict, cfg: dict, budget) -> None:
             continue
         budget.charge(float(cfg["prices"]["image"]), f"character sheet {c['id']}")
         prompt = (
-            f"Character design reference sheet, single full-body front view of {c['name']}: {c['look']}. "
+            f"Character design reference, single full-body front view of {c['name']}: {c['look']}. "
             f"Neutral friendly pose, centered, plain soft light-grey background, no text. Style: {style}"
         )
-        path.write_bytes(_generate_image(cfg, [prompt], "1:1"))
+        path.write_bytes(openrouter.image(cfg["models"]["image"], prompt, [], "1:1"))
         log(f"  [visuals] new character sheet: {path.name}")
-
-
-def _ref_parts(char_ids: list[str]) -> list:
-    from google.genai import types
-
-    parts = []
-    for cid in char_ids[:3]:
-        p = CHAR_DIR / f"{cid}.png"
-        if p.exists():
-            parts.append(types.Part.from_bytes(data=p.read_bytes(), mime_type="image/png"))
-    return parts
 
 
 def make_keyframe(scene: dict, bible: dict, cfg: dict, budget, out: Path) -> Path:
     chars = characters_by_id(bible)
-    who = "; ".join(f"{chars[c]['name']} ({chars[c]['look'].strip()})" for c in scene.get("characters", []) if c in chars)
+    ids = [c for c in scene.get("characters", []) if c in chars][:3]
+    who = "; ".join(f"{chars[c]['name']} ({chars[c]['look'].strip()})" for c in ids)
+    refs = [CHAR_DIR / f"{c}.png" for c in ids if (CHAR_DIR / f"{c}.png").exists()]
     prompt = (
         "Use the attached character reference images to keep every character exactly on-model. "
         f"Create the opening frame of an animated scene, vertical 9:16. Location: {scene['location']}. "
-        f"Characters: {who}. Shot: {scene['visual']} "
-        f"Style: {bible['series']['visual_style']} No text anywhere in the image."
+        f"Characters: {who}. Shot: {scene['visual']} Style: {bible['series']['visual_style']}" + STYLE_GUARD
     )
     budget.charge(float(cfg["prices"]["image"]), "keyframe")
-    data = _generate_image(cfg, _ref_parts(scene.get("characters", [])) + [prompt], "9:16")
-    out.write_bytes(data)
+    out.write_bytes(openrouter.image(cfg["models"]["image"], prompt, refs, "9:16"))
     return out
 
 
@@ -99,13 +54,11 @@ def video_prompt(scene: dict, bible: dict) -> str:
     return (
         f"{bible['series']['visual_style']} Animated scene in {scene['location']}. {scene['visual']} "
         f"{talk} Mouths move in sync with the spoken lines, clear expressive acting, smooth camera. "
-        "Light ambient sound effects, no background music, no narrator, no on-screen text."
+        "Light ambient sound effects, no background music, no narrator." + STYLE_GUARD
     )
 
 
 def make_clip(scene: dict, keyframe: Path, bible: dict, cfg: dict, budget, out: Path) -> Path:
-    from google.genai import types
-
     secs = int(cfg["daily"]["clip_seconds"])
     cost = secs * float(cfg["prices"]["video_per_second"])
     retries = int(cfg["budget"]["max_video_retries"])
@@ -114,34 +67,11 @@ def make_clip(scene: dict, keyframe: Path, bible: dict, cfg: dict, budget, out: 
     for attempt in range(retries + 1):
         budget.charge(cost, "video clip")
         try:
-            op = client().models.generate_videos(
-                model=cfg["models"]["video"],
-                prompt=prompt,
-                image=types.Image(image_bytes=keyframe.read_bytes(), mime_type="image/png"),
-                config=types.GenerateVideosConfig(
-                    aspect_ratio="9:16",
-                    resolution=cfg["models"]["video_resolution"],
-                    negative_prompt=NEGATIVE,
-                    number_of_videos=1,
-                ),
+            return openrouter.video(
+                cfg["models"]["video"], prompt, keyframe, secs, cfg["models"]["video_resolution"], out
             )
-            started = time.time()
-            while not op.done:
-                if time.time() - started > 900:
-                    raise TimeoutError("Veo took more than 15 minutes")
-                time.sleep(10)
-                op = client().operations.get(op)
-            if getattr(op, "error", None):
-                raise RuntimeError(f"Veo error: {op.error}")
-            vids = getattr(op.response, "generated_videos", None) or []
-            if not vids:
-                raise RuntimeError("Veo returned no video (probably filtered)")
-            client().files.download(file=vids[0].video)
-            vids[0].video.save(str(out))
-            log(f"  [visuals] clip ready: {out.name}")
-            return out
         except Exception as e:  # noqa: BLE001
             last_err = e
             log(f"  [visuals] clip attempt {attempt + 1} failed: {e}")
-            prompt = prompt + " Keep it simple, friendly and family-safe."
+            prompt += " Keep it simple, friendly and family-safe."
     raise RuntimeError(f"Clip failed: {last_err}")

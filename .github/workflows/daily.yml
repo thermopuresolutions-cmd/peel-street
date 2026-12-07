@@ -45,8 +45,7 @@ jobs:
 
       - name: Creer et publier
         env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
@@ -70,5 +69,6 @@ jobs:
         run: |
           git config user.name "peel-street-bot"
           git config user.email "peel-street-bot@users.noreply.github.com"
+          git pull --rebase -q || true
           git add state bible/characters 2>/dev/null || true
           git diff --cached --quiet || (git commit -m "Peel Street: mise a jour $(date -u +%F)" && git push)

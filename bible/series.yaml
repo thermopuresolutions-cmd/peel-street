@@ -2,7 +2,7 @@ series:
   title: "Peel Street"
   logline: >
     A cozy apartment building at the edge of a giant kitchen, where a group of fruit
-    neighbors live, scheme, gossip, fall out and make up. Sitcom drama in 25-second episodes.
+    neighbors live, scheme, gossip, fall out and make up. Sitcom drama in 18-second episodes.
   tone: >
     Teen/adult comedy-drama, like a reality show crossed with a sitcom. Fast, punchy,
     petty, warm underneath. PG. Never aimed at young children.
@@ -94,7 +94,7 @@ formats:
   - "building crisis: something breaks and Big Pete has a theory"
 
 rules:
-  - "Episodes are around 24 seconds: exactly 3 scenes of 8 seconds."
+  - "Episodes are around 18 seconds: exactly 3 scenes of 6 seconds. One short line per scene is ideal, two at most."
   - "The first line must hook instantly: conflict, absurd statement or shocking reveal. No introductions."
   - "Max 2 short lines of dialogue per scene, max 12 words per line, spoken by characters on screen."
   - "Story arcs are 2 or 3 parts. Every part except the last ends on a cliffhanger. Last part pays off and teases something new."
