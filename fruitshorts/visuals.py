@@ -70,7 +70,21 @@ def make_keyframe(scene: dict, bible: dict, cfg: dict, budget, out: Path) -> Pat
         f"featuring {who}. Style: {bible['series']['visual_style']}" + SOFTEN + STYLE_GUARD
     )
     out.write_bytes(_image_with_retries(cfg, budget, [prompt, prompt + SOFTEN, simple], refs, "9:16", "keyframe"))
+    _force_9_16(out)
     return out
+
+
+def _force_9_16(path: Path) -> None:
+    """Crops the keyframe to exactly 9:16 so the video model does not add black bars."""
+    import subprocess
+
+    tmp = path.with_name(path.stem + "-916.png")
+    subprocess.run(
+        ["ffmpeg", "-y", "-hide_banner", "-loglevel", "error", "-i", str(path),
+         "-vf", "crop='min(iw,ih*9/16)':'min(ih,iw*16/9)',scale=1080:1920", str(tmp)],
+        check=True,
+    )
+    tmp.replace(path)
 
 
 def video_prompt(scene: dict, bible: dict) -> str:
