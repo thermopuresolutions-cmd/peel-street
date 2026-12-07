@@ -46,7 +46,7 @@ WrapStyle: 0
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Line,DejaVu Sans,74,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,7,3,2,90,90,560,1
+Style: Line,DejaVu Sans,78,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,7,3,2,90,90,560,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -63,9 +63,12 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
             for ln, n in zip(lines, words):
                 span = (usable_end - usable_start) * n / total
                 color = chars.get(ln["speaker"], {}).get("caption_color", "&H00FFFFFF")
-                text = _escape(str(ln["line"]))
+                words_list = _escape(str(ln["line"])).upper().split()
+                # karaoke: each word lights up in the speaker's colour as it is said
+                per = max(int(span * 100 * 0.9 / max(len(words_list), 1)), 8)
+                kara = " ".join(f"{{\\kf{per}}}{w}" for w in words_list)
                 events.append(
-                    f"Dialogue: 0,{_ts(cur)},{_ts(cur + span)},Line,,0,0,0,,{{\\1c{color}\\fad(80,60)}}{text}"
+                    f"Dialogue: 0,{_ts(cur)},{_ts(cur + span)},Line,,0,0,0,,{{\\1c{color}\\2c&H00FFFFFF&\\fad(60,40)}}{kara}"
                 )
                 cur += span
         t0 += dur

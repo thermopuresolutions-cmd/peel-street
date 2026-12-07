@@ -64,6 +64,17 @@ def make_episode(n: int, slot: int, args, cfg: dict, bible: dict, history: list,
         clips = list(pool.map(scene_job, enumerate(scenes, 1)))
 
     final = assemble(clips, scenes, bible, work / "short.mp4")
+    # keep the 3 latest Shorts and their keyframes in the repo so they can be reviewed without the Actions logs
+    latest = OUT_DIR.parent / "latest"
+    latest.mkdir(exist_ok=True)
+    shutil.copy(final, latest / f"{work.name}.mp4")
+    for i in range(1, len(scenes) + 1):
+        if (work / f"scene{i}.png").exists():
+            shutil.copy(work / f"scene{i}.png", latest / f"{work.name}-scene{i}.png")
+    keep = sorted({p.name.split(".")[0].split("-scene")[0] for p in latest.glob("*")})[-3:]
+    for p in latest.glob("*"):
+        if p.name.split(".")[0].split("-scene")[0] not in keep:
+            p.unlink()
     ep["video_file"] = str(final.relative_to(OUT_DIR.parent))
 
     ep["date"] = day
@@ -117,6 +128,13 @@ def main() -> int:
         cfg["models"]["video"] = args.model
     stories = args.stories or int(cfg["daily"]["stories"])
     history = read_json(HISTORY, [])
+    if os.environ.get("GITHUB_EVENT_NAME") == "schedule":
+        today = datetime.now(ZoneInfo(cfg["channel"]["timezone"])).strftime("%Y-%m-%d")
+        done = sum(1 for h in history if h.get("date") == today and h.get("video_id"))
+        if done >= stories:
+            log(f"Already {done} Short(s) today, nothing to do.")
+            return 0
+        stories -= done
     budget = Budget(cfg)
     log(f"Peel Street: {stories} episode(s), month spent so far {budget.spent_month():.2f} $")
 

@@ -2,7 +2,13 @@ name: Peel Street - Short du jour
 
 on:
   schedule:
-    - cron: "0 7 * * *"   # 7 h UTC = 2 h du matin a Quebec (publication a 17 h)
+    # Plusieurs essais par jour : GitHub saute parfois un horaire. Le script ne fait
+    # qu'un seul Short par jour (les essais suivants s'arretent tout seuls).
+    - cron: "17 7 * * *"    # 2 h 17 a Quebec
+    - cron: "47 9 * * *"    # 4 h 47
+    - cron: "23 12 * * *"   # 7 h 23
+    - cron: "53 14 * * *"   # 9 h 53
+    - cron: "31 17 * * *"   # 12 h 31
   push:                 # un commit dans trigger/ lance un test non repertorie
     branches: [main]
     paths: ["trigger/**"]
@@ -73,5 +79,5 @@ jobs:
           git config user.name "peel-street-bot"
           git config user.email "peel-street-bot@users.noreply.github.com"
           git pull --rebase -q || true
-          git add state bible/characters 2>/dev/null || true
+          git add state bible/characters latest 2>/dev/null || true
           git diff --cached --quiet || (git commit -m "Peel Street: mise a jour $(date -u +%F)" && git push)
