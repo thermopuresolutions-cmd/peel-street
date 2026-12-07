@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import base64
+import json
 import os
 import subprocess
 import time
@@ -68,14 +69,19 @@ def image(model: str, prompt: str, refs: list[Path], aspect: str) -> bytes:
             "messages": [{"role": "user", "content": content}],
         },
     )
-    msg = resp["choices"][0]["message"]
-    for img in msg.get("images") or []:
-        url = img.get("image_url", {}).get("url", "")
+    msg = (resp.get("choices") or [{}])[0].get("message") or {}
+    candidates = list(msg.get("images") or [])
+    if isinstance(msg.get("content"), list):
+        candidates += [p for p in msg["content"] if isinstance(p, dict)]
+    for img in candidates:
+        url = (img.get("image_url") or {}).get("url", "") if isinstance(img.get("image_url"), dict) else str(img.get("image_url") or img.get("url") or "")
+        if img.get("b64_json"):
+            return base64.b64decode(img["b64_json"])
         if url.startswith("data:"):
             return base64.b64decode(url.split(",", 1)[1])
         if url.startswith("http"):
             return requests.get(url, timeout=60).content
-    raise RuntimeError("The image model returned no image")
+    raise RuntimeError("The image model returned no image: " + json.dumps(resp)[:600])
 
 
 # ---------- video ----------

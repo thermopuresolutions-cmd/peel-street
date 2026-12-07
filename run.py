@@ -21,7 +21,11 @@ from fruitshorts.writer import open_arc, write_episode
 HISTORY = STATE_DIR / "history.json"
 
 
+NOTES: list[str] = []
+
+
 def summary_line(text: str) -> None:
+    NOTES.append(text)
     path = os.environ.get("GITHUB_STEP_SUMMARY")
     if path:
         with open(path, "a", encoding="utf-8") as f:
@@ -93,6 +97,7 @@ def main() -> int:
         ensure_character_sheets(bible, cfg, budget)
     except BudgetExceeded as e:
         log(str(e))
+        summary_line(f"- Budget: {e}")
         return 0
 
     made, failed = 0, 0
@@ -122,5 +127,26 @@ def main() -> int:
     return 1 if failed and not made else 0
 
 
+def _report(status: str, detail: str = "") -> None:
+    """Writes state/last_run.json (committed by the workflow) so problems can be read without the Actions logs."""
+    for name in ("OPENROUTER_API_KEY", "YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN"):
+        val = os.environ.get(name)
+        if val:
+            detail = detail.replace(val, "***")
+    write_json(
+        STATE_DIR / "last_run.json",
+        {"at": datetime.now(ZoneInfo("America/Toronto")).isoformat(timespec="seconds"), "status": status, "detail": detail[-4000:]},
+    )
+
+
 if __name__ == "__main__":
-    raise SystemExit(main())
+    try:
+        code = main()
+        _report("ok" if code == 0 else "partial", "\n".join(NOTES))
+    except SystemExit as e:
+        if not isinstance(e.code, int):
+            _report("error", str(e.code))
+        raise
+    except Exception:  # noqa: BLE001
+        _report("error", traceback.format_exc())
+        raise
