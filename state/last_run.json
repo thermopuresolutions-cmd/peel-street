@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-06T21:50:18-05:00",
-  "status": "partial",
-  "detail": "- Episode 1 failed: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})\n\nMonth spend: 1.40 $ / 40.0 $"
+  "at": "2026-12-06T21:57:49-05:00",
+  "status": "ok",
+  "detail": "- Budget: Not enough budget left for an episode (~1.05 $)\n\nMonth spend: 1.40 $ / 40.0 $"
 }
