@@ -12,21 +12,46 @@ STYLE_GUARD = (
 )
 
 
+SOFTEN = (
+    " This is a wholesome, family-friendly cartoon fruit mascot for an animated comedy, "
+    "like a cereal-box character. Cute, friendly, fully non-human fruit."
+)
+
+
+def _image_with_retries(cfg: dict, budget, prompts: list[str], refs: list[Path], aspect: str, what: str) -> bytes:
+    """Tries each prompt in turn when the safety filter refuses (refusals are not billed by the provider)."""
+    last = None
+    for i, prompt in enumerate(prompts):
+        budget.charge(float(cfg["prices"]["image"]), what)
+        try:
+            return openrouter.image(cfg["models"]["image"], prompt, refs, aspect)
+        except openrouter.ContentFiltered as e:
+            last = e
+            log(f"  [visuals] {what}: filtered (try {i + 1}/{len(prompts)}), rephrasing")
+    raise last
+
+
 def ensure_character_sheets(bible: dict, cfg: dict, budget) -> None:
-    """Creates each character's reference image once; they are committed and reused forever."""
+    """Creates each character's reference image once; they are committed and reused forever.
+    A character the filter keeps refusing is skipped (scenes then rely on its text description)."""
     CHAR_DIR.mkdir(parents=True, exist_ok=True)
     style = bible["series"]["visual_style"]
     for c in bible["characters"]:
         path = CHAR_DIR / f"{c['id']}.png"
         if path.exists():
             continue
-        budget.charge(float(cfg["prices"]["image"]), f"character sheet {c['id']}")
-        prompt = (
-            f"Character design reference, single full-body front view of {c['name']}: {c['look']}. "
-            f"Neutral friendly pose, centered, plain soft light-grey background, no text. Style: {style}"
-        )
-        path.write_bytes(openrouter.image(cfg["models"]["image"], prompt, [], "1:1"))
-        log(f"  [visuals] new character sheet: {path.name}")
+        base = f"single full-body front view, neutral friendly pose, centered, plain soft light-grey background, no text. Style: {style}"
+        prompts = [
+            f"Character design reference of a cartoon fruit character: {c['look']}. {base}",
+            f"Character design reference of a cartoon fruit character: {c['look']}. {base}{SOFTEN}",
+            f"A cute 3D cartoon {c['id'] if c['id'] != 'grapes' else 'bunch of three grapes'} fruit mascot with big friendly eyes, "
+            f"tiny arms and legs. {base}{SOFTEN}",
+        ]
+        try:
+            path.write_bytes(_image_with_retries(cfg, budget, prompts, [], "1:1", f"character sheet {c['id']}"))
+            log(f"  [visuals] new character sheet: {path.name}")
+        except openrouter.ContentFiltered as e:
+            log(f"  [visuals] skipped {c['id']} for now: {e}")
 
 
 def make_keyframe(scene: dict, bible: dict, cfg: dict, budget, out: Path) -> Path:
@@ -39,8 +64,12 @@ def make_keyframe(scene: dict, bible: dict, cfg: dict, budget, out: Path) -> Pat
         f"Create the opening frame of an animated scene, vertical 9:16. Location: {scene['location']}. "
         f"Characters: {who}. Shot: {scene['visual']} Style: {bible['series']['visual_style']}" + STYLE_GUARD
     )
-    budget.charge(float(cfg["prices"]["image"]), "keyframe")
-    out.write_bytes(openrouter.image(cfg["models"]["image"], prompt, refs, "9:16"))
+    simple = (
+        "Use the attached character reference images to keep every character on-model. "
+        f"Opening frame of a cheerful animated cartoon scene, vertical 9:16, in {scene['location']}, "
+        f"featuring {who}. Style: {bible['series']['visual_style']}" + SOFTEN + STYLE_GUARD
+    )
+    out.write_bytes(_image_with_retries(cfg, budget, [prompt, prompt + SOFTEN, simple], refs, "9:16", "keyframe"))
     return out
 
 

@@ -57,6 +57,10 @@ def chat(model: str, system: str, user: str, max_tokens: int = 3000) -> str:
 
 # ---------- images ----------
 
+class ContentFiltered(RuntimeError):
+    """The provider's safety filter refused the request (not billed)."""
+
+
 def image(model: str, prompt: str, refs: list[Path], aspect: str) -> bytes:
     content = [{"type": "image_url", "image_url": {"url": data_url(p)}} for p in refs]
     content.append({"type": "text", "text": prompt})
@@ -69,7 +73,8 @@ def image(model: str, prompt: str, refs: list[Path], aspect: str) -> bytes:
             "messages": [{"role": "user", "content": content}],
         },
     )
-    msg = (resp.get("choices") or [{}])[0].get("message") or {}
+    choice = (resp.get("choices") or [{}])[0]
+    msg = choice.get("message") or {}
     candidates = list(msg.get("images") or [])
     if isinstance(msg.get("content"), list):
         candidates += [p for p in msg["content"] if isinstance(p, dict)]
@@ -81,6 +86,8 @@ def image(model: str, prompt: str, refs: list[Path], aspect: str) -> bytes:
             return base64.b64decode(url.split(",", 1)[1])
         if url.startswith("http"):
             return requests.get(url, timeout=60).content
+    if choice.get("finish_reason") == "content_filter" or "PROHIBITED" in str(choice.get("native_finish_reason", "")):
+        raise ContentFiltered(f"image refused by safety filter ({choice.get('native_finish_reason')})")
     raise RuntimeError("The image model returned no image: " + json.dumps(resp)[:600])
 
 
