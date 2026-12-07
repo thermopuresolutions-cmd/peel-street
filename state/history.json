@@ -1,1 +1,82 @@
-[]
+[
+  {
+    "arc_id": "ava-3b-mystery",
+    "arc_title": "The Door in the Boiler Room",
+    "part": 1,
+    "parts_total": 2,
+    "format": "mystery",
+    "title": "Ava Avocado Has a Secret Door Under Peel Street (Part 1)",
+    "description": "Big Pete swears the new tenant in 3B is behind the weird humming in the walls. Then Ava walks straight into a door that shouldn't exist. What do YOU think is behind it?",
+    "hashtags": [
+      "#shorts",
+      "#peelstreet",
+      "#animation",
+      "#mystery",
+      "#cartoon",
+      "#funny"
+    ],
+    "summary": "Big Pete shows Sasha the boiler room, where a strange hum keeps getting louder, and he blames Ava. Ava calmly appears, unlocks a hidden door in the wall with a tiny golden key and steps through, leaving the door open just a crack as a glowing light spills out.",
+    "next_part_hook": "Pete and Sasha follow Ava through the hidden door and discover what is glowing behind it, and why Ava has the key.",
+    "scenes": [
+      {
+        "location": "the building's basement boiler room, pipes, mysterious door",
+        "characters": [
+          "pete",
+          "sasha"
+        ],
+        "visual": "Dim boiler room with steaming pipes and a low green hum that makes dust tremble. Big Pete points his flashlight at a wall with wide serious eyes while Sasha films him on her tiny pink phone, leaning in, thrilled. Slow push-in on Pete's face, the pipes rattling behind him.",
+        "dialogue": [
+          {
+            "speaker": "pete",
+            "line": "The humming started the day Ava moved into 3B."
+          },
+          {
+            "speaker": "sasha",
+            "line": "Wait, say that again for the camera. Slower, scarier."
+          }
+        ]
+      },
+      {
+        "location": "the building's basement boiler room, pipes, mysterious door",
+        "characters": [
+          "pete",
+          "sasha",
+          "ava"
+        ],
+        "visual": "Pete and Sasha spin around as Ava steps out of the shadows behind them, sunglasses reflecting the pipe lights, calm knowing smile. Sasha gasps and nearly drops her phone, while Pete freezes with his flashlight under his chin. Quick whip-pan from them to Ava.",
+        "dialogue": [
+          {
+            "speaker": "ava",
+            "line": "You two are very loud for people investigating quietly."
+          },
+          {
+            "speaker": "pete",
+            "line": "That's exactly what a suspicious avocado would say."
+          }
+        ]
+      },
+      {
+        "location": "the building's basement boiler room, pipes, mysterious door",
+        "characters": [
+          "ava",
+          "pete",
+          "sasha"
+        ],
+        "visual": "Ava pulls a tiny golden key from behind her sunglasses and touches it to the bare brick wall. A seam of golden light traces the outline of a small arched door that swings open, spilling warm glowing light across Pete and Sasha's stunned faces. Ava steps inside and the door stays open a crack. Dramatic slow zoom on the glowing gap, Sasha's phone slipping slightly in her hand.",
+        "dialogue": [
+          {
+            "speaker": "ava",
+            "line": "Finally. It's time someone found out."
+          },
+          {
+            "speaker": "sasha",
+            "line": "Pete... that door was NOT on the building plans."
+          }
+        ]
+      }
+    ],
+    "video_file": "outputs/2026-12-06-1/short.mp4",
+    "date": "2026-12-06",
+    "video_id": "AXvFpvwfsc4"
+  }
+]
