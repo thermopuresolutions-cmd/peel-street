@@ -1,108 +1,112 @@
 series:
   title: "Peel Street"
   logline: >
-    A cozy apartment building at the edge of a giant kitchen, where a group of fruit
-    neighbors live, scheme, gossip, fall out and make up. Sitcom drama in 18-second episodes.
+    Adult fruit people living in a glossy big city: money, love triangles, betrayal, revenge,
+    rags-to-riches and shocking reveals. A soap opera / reality-TV drama told in 30-second episodes.
   tone: >
-    Teen/adult comedy-drama, like a reality show crossed with a sitcom. Fast, punchy,
-    petty, warm underneath. PG. Never aimed at young children.
+    Addictive adult melodrama with dark humor, like a viral reality show or telenovela.
+    High stakes, petty revenge, jaw-drop twists, characters you love to hate.
+    PG-13: no sex, no nudity, no gore. NOT for children, never cute or babyish.
   language: en
   visual_style: >
-    High-quality stylized 3D animated feature-film look, soft global illumination,
-    warm saturated colors, expressive cartoon faces with big eyes and readable mouths,
-    tiny cartoon arms and legs, shallow depth of field, cinematic vertical framing.
+    Hyper-detailed cinematic 3D render, realistic lighting and materials, shallow depth of field,
+    film color grading, like a big-budget animated feature mixed with a live-action music video.
+    Characters are full-size adult humanoids with a realistic human body, hands and fashionable
+    real clothes, and a large photoreal fruit as their head with an expressive, human-like face
+    (realistic eyes, eyebrows, lips, teeth). Realistic city environments and extras.
 
 characters:
   - id: manny
     name: "Manny Mango"
     look: >
-      a plump ripe mango with a red-to-orange-to-yellow gradient skin, a single small green
-      leaf on top like a cowlick, big warm brown eyes, a confident lopsided smirk,
-      tiny white sneakers
-    personality: "Smooth-talking schemer with a big heart. Always one plan away from disaster."
-    voice: "smooth, confident young male voice with a playful swagger"
+      a tall muscular man in his 30s with a photoreal ripe red-orange mango head with a small leaf on top,
+      sharp eyebrows, confident smirk, gold chain, open black silk shirt, expensive watch
+    personality: "Flashy self-made millionaire with a secret past. Charming liar. Always cheating the system."
+    voice: "deep, smooth, arrogant male voice"
     caption_color: "&H0037A5FF"
   - id: lola
     name: "Lola Lemon"
     look: >
-      a bright yellow oval lemon with half-lidded unimpressed green eyes, a tiny black beret,
-      arms often crossed
-    personality: "Sarcastic, sharp, secretly soft. Manny's ex. Sees through every scheme."
-    voice: "dry, deadpan young female voice, sarcastic"
+      an elegant woman in her late 20s with a photoreal bright yellow lemon head, glossy lips,
+      sharp eyeliner, long gold earrings, fitted white blazer and high heels
+    personality: "Manny's ex-fiancee. Ice-cold, brilliant lawyer. Plans revenge three steps ahead."
+    voice: "cold, sharp, confident female voice"
     caption_color: "&H0000F0FF"
   - id: benny
     name: "Benny Banana"
     look: >
-      a tall slightly curved yellow banana with wide nervous blue eyes, a small red bow tie,
-      cute brown freckles that appear on his cheeks when he panics
-    personality: "Anxious, loyal best friend of Manny. Dragged into every plan. Overthinks everything."
-    voice: "high-pitched, fast, nervous young male voice"
+      a lanky man in his 20s with a photoreal yellow banana head with a few brown spots,
+      worried eyes, delivery-company uniform and cap, cheap sneakers
+    personality: "Broke delivery guy, Manny's childhood best friend. Honest, underestimated, secretly the smartest."
+    voice: "nervous, fast, friendly male voice"
     caption_color: "&H0066FFFF"
   - id: sasha
     name: "Sasha Strawberry"
     look: >
-      a glossy red strawberry with a leafy green top styled like a high ponytail,
-      sparkly eyelashes, always holding a tiny pink smartphone
-    personality: "Influencer. Films everything. Turns every drama into content."
-    voice: "bubbly, dramatic young female voice, influencer energy"
+      a glamorous woman in her 20s with a photoreal glossy red strawberry head, long lashes,
+      designer sunglasses on top, pink designer outfit, phone always filming
+    personality: "Influencer with 10M followers. Will expose anyone for views. Dating Manny for clout."
+    voice: "bubbly, dramatic, fake-sweet female voice"
     caption_color: "&H008080FF"
   - id: pete
-    name: "Big Pete Pineapple"
+    name: "Pete Pineapple"
     look: >
-      a tall burly pineapple with a spiky green crown, thick friendly eyebrows,
-      a small brown tool belt around his middle
-    personality: "Building superintendent. Gentle giant. Has a conspiracy theory for everything."
-    voice: "deep, slow, calm male voice"
+      a huge broad-shouldered man in his 50s with a photoreal pineapple head with a spiky crown,
+      scar on one eyebrow, tailored dark suit, intimidating calm
+    personality: "Owns half the city. Manny owes him a fortune. Speaks slowly, never bluffs."
+    voice: "very deep, slow, menacing male voice"
     caption_color: "&H0000D7FF"
   - id: ava
     name: "Ava Avocado"
     look: >
-      a whole dark green avocado with bumpy skin, small round black sunglasses,
-      a calm knowing smile
-    personality: "Mysterious new tenant in 3B. Nobody knows where she came from. Keeps winning."
+      a mysterious woman in her 30s with a photoreal dark green avocado head, calm knowing smile,
+      black trench coat, leather gloves, sunglasses
+    personality: "Nobody knows who she works for. Appears whenever a secret is about to come out."
     voice: "low, calm, mysterious female voice"
     caption_color: "&H0050C878"
-  - id: grapes
-    name: "The Grape Bunch (Grace, Gina and Greg)"
+  - id: gina
+    name: "Gina Grape"
     look: >
-      three small round purple grapes joined on one green stem, each with tiny gossipy eyes,
-      always leaning in to whisper
-    personality: "The building's gossip chorus. They know everything first and get it slightly wrong."
-    voice: "three quick whispery gossiping voices finishing each other's sentences"
+      a stylish woman in her 40s with a photoreal deep purple grape-cluster head shaped like a bob haircut,
+      cat-eye glasses, leopard coat, glass of sparkling water
+    personality: "Gossip queen who runs the hottest restaurant in town. Knows everything, sells secrets."
+    voice: "raspy, gossipy, theatrical female voice"
     caption_color: "&H00D670B0"
 
 locations:
-  - "the Peel Street lobby, checkered floor, brass mailboxes, a potted herb"
-  - "the laundry room, humming machines, warm steam, a lost sock pile"
-  - "the rooftop garden at sunset, string lights, giant kitchen skyline behind"
-  - "the narrow third-floor hallway outside apartment 3B, flickering light"
-  - "The Crisper, a tiny corner store with glowing fridge doors"
-  - "the Counter Cafe, a cozy diner built on a giant kitchen counter"
-  - "the old elevator, wood panels, buttons that stick"
-  - "Manny and Benny's messy apartment, posters, a beanbag"
-  - "the building's basement boiler room, pipes, mysterious door"
-  - "the front steps of Peel Street at night, streetlamp, light rain"
+  - "a luxury penthouse at night, floor-to-ceiling windows, city lights"
+  - "Gina's upscale restaurant, candlelight, crowded tables, waiters"
+  - "a rainy downtown street at night, neon signs, wet asphalt reflections"
+  - "a courtroom with wooden benches and a stern judge"
+  - "a glamorous wedding venue with white flowers and guests"
+  - "a hospital corridor with harsh fluorescent light"
+  - "an underground parking garage, concrete pillars, a black luxury car"
+  - "a cramped cheap apartment with peeling wallpaper"
+  - "a rooftop party with a pool, DJ booth and influencers"
+  - "a police interrogation room with a one-way mirror"
+  - "a private jet cabin with leather seats"
+  - "a car dealership showroom with sports cars"
 
 formats:
-  - "scheme gone wrong: Manny has a plan, it backfires in an unexpected way"
-  - "mystery: something odd happens in the building, the gang investigates"
-  - "rivalry: two characters compete over something petty"
-  - "misunderstanding: the Grape Bunch spreads a half-heard rumor"
-  - "secret reveal: a hidden truth about a character comes out"
-  - "bet or challenge: someone bets they can do something absurd"
-  - "viral moment: Sasha's video blows up and causes chaos"
-  - "building crisis: something breaks and Big Pete has a theory"
+  - "betrayal reveal: someone close is exposed as the traitor"
+  - "revenge served cold: a humiliated character turns the tables"
+  - "rags to riches: the underdog suddenly reveals power or money"
+  - "public humiliation: a secret exposed in front of everyone (wedding, party, livestream)"
+  - "love triangle: two characters discover they are dating the same person"
+  - "debt collector: someone comes to collect what they are owed"
+  - "secret identity: a character is not who everyone thought"
+  - "karma: the arrogant character instantly gets what they deserve"
 
 rules:
-  - "Episodes are around 18 seconds: exactly 3 scenes of 6 seconds. One short line per scene is ideal, two at most."
-  - "The first line must hook instantly: conflict, absurd statement or shocking reveal. No introductions."
-  - "Max 2 short lines of dialogue per scene, max 12 words per line, spoken by characters on screen."
-  - "Story arcs are 2 or 3 parts. Every part except the last ends on a cliffhanger. Last part pays off and teases something new."
-  - "Every episode must make sense alone for a new viewer within the first 3 seconds."
-  - "Characters stay consistent with their personality and relationships."
-  - "Never show fruit being cut, peeled, squished, blended, eaten, rotting, hurt or in danger of being eaten. No knives, no blenders, no kitchen tools as threats."
-  - "No gore, no gross-out, nothing distressing, no romance beyond light flirting, no real brands, real people or songs."
+  - "Each episode is about 32 seconds: exactly 4 scenes of 8 seconds."
+  - "Scene 1, line 1 must be a shocking hook in the first second: an accusation, a reveal, a threat or an absurd stake. No setup, no greetings."
+  - "Every scene adds a new twist or escalation. Scene 4 ends on a jaw-drop cliffhanger (or a satisfying payoff in the final part)."
+  - "1 or 2 short lines per scene, max 14 words per line, spoken by characters on screen. Dialogue is sharp, dramatic, quotable."
+  - "Arcs are 3 parts. Parts 1 and 2 end on cliffhangers. Part 3 delivers the payoff and opens a new mystery."
+  - "Each episode makes sense alone for a new viewer within 2 seconds."
+  - "Adult drama only: money, power, love, betrayal, revenge, status. Never childish, never cute, never school or playground stories."
+  - "No sex or nudity, no gore, no weapons pointed at anyone, no drugs. Threats stay verbal. No real brands, teams, logos, celebrities or songs."
+  - "Never show fruit being cut, peeled, squished, blended or eaten."
   - "No on-screen text in the video itself (captions are added later)."
-  - "Comedy comes from personalities, timing and twists, not from cruelty."
 
 ideas_from_tristan: []

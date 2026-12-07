@@ -7,14 +7,14 @@ from . import openrouter
 from .common import CHAR_DIR, characters_by_id, log
 
 STYLE_GUARD = (
-    " No on-screen text, no subtitles, no logos, no humans or human hands. "
-    "No knives, blenders, cutting, peeling, squishing or eating of fruit."
+    " Every character has a fruit head (no human heads or human faces). No on-screen text, no subtitles, "
+    "no logos or brands. No knives, blenders, cutting, peeling, squishing or eating of fruit."
 )
 
 
 SOFTEN = (
-    " This is a wholesome, family-friendly cartoon fruit mascot for an animated comedy, "
-    "like a cereal-box character. Cute, friendly, fully non-human fruit."
+    " This is a fictional character for a stylized animated TV drama. Fully clothed, non-violent, "
+    "tasteful, suitable for a general audience."
 )
 
 
@@ -40,12 +40,12 @@ def ensure_character_sheets(bible: dict, cfg: dict, budget) -> None:
         path = CHAR_DIR / f"{c['id']}.png"
         if path.exists():
             continue
-        base = f"single full-body front view, neutral friendly pose, centered, plain soft light-grey background, no text. Style: {style}"
+        base = f"single full-body front view, standing pose with attitude, centered, plain soft light-grey background, no text. Style: {style}"
         prompts = [
-            f"Character design reference of a cartoon fruit character: {c['look']}. {base}",
-            f"Character design reference of a cartoon fruit character: {c['look']}. {base}{SOFTEN}",
-            f"A cute 3D cartoon {c['id'] if c['id'] != 'grapes' else 'bunch of three grapes'} fruit mascot with big friendly eyes, "
-            f"tiny arms and legs. {base}{SOFTEN}",
+            f"Character design reference for an animated drama: {c['look']}. {base}",
+            f"Character design reference for an animated drama: {c['look']}. {base}{SOFTEN}",
+            f"Character design reference: an adult humanoid character in stylish clothes whose head is a photoreal "
+            f"{c['name'].split()[-1].lower()}, with an expressive human-like face. {base}{SOFTEN}",
         ]
         try:
             path.write_bytes(_image_with_retries(cfg, budget, prompts, [], "1:1", f"character sheet {c['id']}"))
