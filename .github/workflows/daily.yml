@@ -3,6 +3,9 @@ name: Peel Street - Short du jour
 on:
   schedule:
     - cron: "0 7 * * *"   # 7 h UTC = 2 h du matin a Quebec (publication a 17 h)
+  push:                 # un commit dans trigger/ lance un test non repertorie
+    branches: [main]
+    paths: ["trigger/**"]
   workflow_dispatch:
     inputs:
       stories:
@@ -50,7 +53,7 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
         run: |
-          ARGS="--privacy ${{ inputs.privacy || 'scheduled' }}"
+          ARGS="--privacy ${{ inputs.privacy || (github.event_name == 'push' && 'unlisted') || 'scheduled' }}"
           if [ -n "${{ inputs.stories }}" ]; then ARGS="$ARGS --stories ${{ inputs.stories }}"; fi
           if [ "${{ inputs.dry_run }}" = "true" ]; then ARGS="$ARGS --dry-run"; fi
           python run.py $ARGS
