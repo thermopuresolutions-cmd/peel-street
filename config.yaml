@@ -28,7 +28,7 @@ prices:
   writer_per_episode: 0.03
 
 budget:
-  daily_cap_usd: 1.75         # le script refuse de dépenser plus par jour
+  daily_cap_usd: 3.0          # le script refuse de dépenser plus par jour
   monthly_cap_usd: 40.0       # et plus par mois civil
   max_video_retries: 1        # nouvel essai max par clip raté
 
