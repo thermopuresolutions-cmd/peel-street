@@ -23,11 +23,10 @@ def publish_time(cfg: dict, slot: int, now: datetime | None = None) -> datetime 
     return target.astimezone(timezone.utc)
 
 
-def _service():
+def _credentials():
     from google.oauth2.credentials import Credentials
-    from googleapiclient.discovery import build
 
-    creds = Credentials(
+    return Credentials(
         token=None,
         refresh_token=require_env("YT_REFRESH_TOKEN"),
         token_uri="https://oauth2.googleapis.com/token",
@@ -35,7 +34,25 @@ def _service():
         client_secret=require_env("YT_CLIENT_SECRET"),
         scopes=SCOPES,
     )
-    return build("youtube", "v3", credentials=creds, cache_discovery=False)
+
+
+def check_auth() -> None:
+    """Fails fast (before any money is spent) if the YouTube authorization does not work."""
+    from google.auth.transport.requests import Request
+
+    try:
+        _credentials().refresh(Request())
+    except Exception as e:  # noqa: BLE001
+        raise SystemExit(
+            "Autorisation YouTube refusee (" + str(e)[:120] + "). Verifie les secrets YT_REFRESH_TOKEN "
+            "(doit commencer par 1//), YT_CLIENT_ID et YT_CLIENT_SECRET (meme client Google)."
+        )
+
+
+def _service():
+    from googleapiclient.discovery import build
+
+    return build("youtube", "v3", credentials=_credentials(), cache_discovery=False)
 
 
 def build_body(ep: dict, cfg: dict, privacy: str, when: datetime | None) -> dict:

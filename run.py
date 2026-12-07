@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import argparse
 import os
+import shutil
 import traceback
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime
@@ -19,6 +20,7 @@ from fruitshorts.common import OUT_DIR, STATE_DIR, load_bible, load_config, log,
 from fruitshorts.writer import open_arc, write_episode
 
 HISTORY = STATE_DIR / "history.json"
+PENDING = STATE_DIR / "pending"   # finished Shorts whose upload failed; retried at the next run
 
 
 NOTES: list[str] = []
@@ -64,15 +66,42 @@ def make_episode(n: int, slot: int, args, cfg: dict, bible: dict, history: list,
     final = assemble(clips, scenes, bible, work / "short.mp4")
     ep["video_file"] = str(final.relative_to(OUT_DIR.parent))
 
+    ep["date"] = day
+    ep["video_id"] = None
     if args.dry_run:
         log("  [run] dry run: not uploaded")
-        ep["video_id"] = None
-    else:
+        return ep
+    try:
         from fruitshorts.youtube import upload
 
         ep["video_id"] = upload(final, ep, cfg, args.privacy, slot)
-    ep["date"] = day
+    except Exception as e:  # noqa: BLE001  keep the paid-for video and retry next run
+        keep = PENDING / work.name
+        keep.mkdir(parents=True, exist_ok=True)
+        shutil.copy(final, keep / "short.mp4")
+        ep["video_file"] = str((keep / "short.mp4").relative_to(OUT_DIR.parent))
+        write_json(keep / "episode.json", ep)
+        raise RuntimeError(f"upload failed, video kept for next run: {e}") from e
     return ep
+
+
+def upload_pending(cfg: dict, args, history: list) -> None:
+    from fruitshorts.youtube import upload
+
+    for folder in sorted(PENDING.glob("*")) if PENDING.exists() else []:
+        ep_file, vid = folder / "episode.json", folder / "short.mp4"
+        if not (ep_file.exists() and vid.exists()):
+            continue
+        ep = read_json(ep_file, {})
+        try:
+            ep["video_id"] = upload(vid, ep, cfg, args.privacy, 0)
+        except Exception as e:  # noqa: BLE001
+            log(f"  [pending] {folder.name} still not uploaded: {e}")
+            continue
+        history.append(ep)
+        write_json(HISTORY, history)
+        shutil.rmtree(folder)
+        summary_line(f"- Uploaded pending episode: **{ep.get('title')}** https://youtube.com/shorts/{ep['video_id']}")
 
 
 def main() -> int:
@@ -90,6 +119,12 @@ def main() -> int:
     history = read_json(HISTORY, [])
     budget = Budget(cfg)
     log(f"Peel Street: {stories} episode(s), month spent so far {budget.spent_month():.2f} $")
+
+    if not args.dry_run:
+        from fruitshorts.youtube import check_auth
+
+        check_auth()
+        upload_pending(cfg, args, history)
 
     from fruitshorts.visuals import ensure_character_sheets
 
