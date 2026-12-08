@@ -176,5 +176,100 @@
     "video_file": "outputs/2026-12-07-1/short.mp4",
     "date": "2026-12-07",
     "video_id": "sVsU2K48XrE"
+  },
+  {
+    "arc_id": "benny-takeover-showroom",
+    "arc_title": "The Delivery Guy Who Bought Everything",
+    "part": 2,
+    "parts_total": 3,
+    "format": "betrayal reveal: someone close is exposed as the traitor",
+    "title": "Lola Made Benny a Millionaire. The Price Is Terrifying (Part 2)",
+    "description": "Manny finds out who really paid for Benny's empire, and Benny is terrified of what it costs. Lola is three steps ahead, but is she the one pulling the strings? Who do you trust: Lola, Benny or Pete?",
+    "hashtags": [
+      "#shorts",
+      "#peelstreet",
+      "#drama",
+      "#plottwist",
+      "#revenge",
+      "#fruitdrama"
+    ],
+    "summary": "Manny accuses Benny of being Lola's puppet, and Benny privately admits she put every illegal deal under his name, making him the fall guy. Benny reveals he has been recording Lola, but Pete steps out of the black car and claims Lola has worked for him all along.",
+    "next_part_hook": "Is Lola truly Pete's pawn or playing him too, what does Benny's recording prove, and who will Manny and Benny betray to survive?",
+    "scenes": [
+      {
+        "location": "a car dealership showroom with sports cars",
+        "characters": [
+          "manny",
+          "benny",
+          "lola"
+        ],
+        "visual": "Close tracking shot circling the three. Manny, furious, jabs a finger at Benny, who stands stiff in a too-big suit and sweats under the showroom lights. Lola leans calmly against a red sports car, holding a leather folder and smiling like a cat. Slow push-in on Benny's trembling hands.",
+        "dialogue": [
+          {
+            "speaker": "manny",
+            "line": "Benny, Lola is using you! She never funds anything for free!"
+          },
+          {
+            "speaker": "lola",
+            "line": "Correct. Benny, tell him whose name is on every contract."
+          }
+        ]
+      },
+      {
+        "location": "an underground parking garage, concrete pillars, a black luxury car",
+        "characters": [
+          "manny",
+          "benny"
+        ],
+        "visual": "Manny drags Benny behind a concrete pillar, and the shot cuts to a tense two-shot with flickering overhead lights. Benny glances over his shoulder, whispering and panicked. Manny's smirk fades as the truth sinks in. A black luxury car idles in the background with its headlights off.",
+        "dialogue": [
+          {
+            "speaker": "benny",
+            "line": "Mine, Manny. She hid every crooked deal under my name."
+          },
+          {
+            "speaker": "benny",
+            "line": "I'm not the owner. I'm the fall guy."
+          }
+        ]
+      },
+      {
+        "location": "an underground parking garage, concrete pillars, a black luxury car",
+        "characters": [
+          "manny",
+          "benny",
+          "lola"
+        ],
+        "visual": "Lola's heels click as she steps out from behind a pillar, slowly clapping. Benny, suddenly calm, lifts his phone to show a glowing red recording screen. Lola's smile tightens by a fraction. Quick push-in on Benny's determined eyes, then on Lola's eyeliner.",
+        "dialogue": [
+          {
+            "speaker": "benny",
+            "line": "I've recorded everything since the showroom, Lola. Every word."
+          },
+          {
+            "speaker": "lola",
+            "line": "Smart, Benny. But you're not the only one recording."
+          }
+        ]
+      },
+      {
+        "location": "an underground parking garage, concrete pillars, a black luxury car",
+        "characters": [
+          "pete",
+          "lola",
+          "manny"
+        ],
+        "visual": "The black luxury car's door opens slowly. Pete Pineapple steps out, buttoning his dark suit, calm and enormous. Lola steps to his side without fear and lowers her eyes respectfully. Manny freezes, and the camera whip-pans from Manny's shocked face to Pete's scarred eyebrow, ending on a menacing close-up.",
+        "dialogue": [
+          {
+            "speaker": "pete",
+            "line": "Lola never worked for you, Manny. She has always worked for me."
+          }
+        ]
+      }
+    ],
+    "video_file": "outputs/2026-12-08-1/short.mp4",
+    "date": "2026-12-08",
+    "video_id": "jXBwKXJ9WDM"
   }
 ]
