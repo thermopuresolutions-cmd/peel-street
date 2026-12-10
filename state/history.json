@@ -271,5 +271,105 @@
     "video_file": "outputs/2026-12-08-1/short.mp4",
     "date": "2026-12-08",
     "video_id": "jXBwKXJ9WDM"
+  },
+  {
+    "arc_id": "benny-takeover-showroom",
+    "arc_title": "The Delivery Guy Who Bought Everything",
+    "part": 3,
+    "parts_total": 3,
+    "format": "betrayal reveal: someone close is exposed as the traitor",
+    "title": "He Recorded Everything: Pete's Empire Falls in 30 Seconds (Part 3)",
+    "description": "Benny's secret recording exposes who Lola really plays, and Manny sells out his best friend to save himself. But someone else just hit send. Who do you think sent it?",
+    "hashtags": [
+      "#shorts",
+      "#peelstreet",
+      "#drama",
+      "#plottwist",
+      "#revenge",
+      "#storytime"
+    ],
+    "summary": "Benny plays his recording, which proves Lola has been building a case against Pete. Manny betrays Benny by trying to sell the phone to Pete, but the recording was already sent to the police, and Pete is arrested. Lola swears she didn't send it, and Ava is revealed holding the phone that did.",
+    "next_part_hook": "Ava sent the recording. Who does she really work for, and what does she want from Benny, Lola and Manny now?",
+    "scenes": [
+      {
+        "location": "an underground parking garage, concrete pillars, a black luxury car",
+        "characters": [
+          "benny",
+          "pete",
+          "lola"
+        ],
+        "visual": "Low-angle tense shot. Benny holds up his cracked phone with a shaking but determined hand, facing towering Pete beside the black luxury car. Lola stands in the background, her face unreadable. Slow push-in on Benny's spotted banana face as he stops looking nervous.",
+        "dialogue": [
+          {
+            "speaker": "benny",
+            "line": "Lola isn't your pawn, Pete. She's been recording you too."
+          },
+          {
+            "speaker": "pete",
+            "line": "Play it. Slowly."
+          }
+        ]
+      },
+      {
+        "location": "an underground parking garage, concrete pillars, a black luxury car",
+        "characters": [
+          "pete",
+          "lola",
+          "benny"
+        ],
+        "visual": "Close-up on the phone speaker, then a slow swing to Pete's scarred eyebrow twitching as Lola's recorded voice echoes off the concrete. Lola steps into the light, a cold smile, adjusting her white blazer. Benny glances between them.",
+        "dialogue": [
+          {
+            "speaker": "lola",
+            "line": "Every illegal deal is in your handwriting, Pete. Not Benny's."
+          },
+          {
+            "speaker": "pete",
+            "line": "Then you signed your own ending, counselor."
+          }
+        ]
+      },
+      {
+        "location": "an underground parking garage, concrete pillars, a black luxury car",
+        "characters": [
+          "manny",
+          "benny",
+          "pete"
+        ],
+        "visual": "Manny lunges and snatches the phone from Benny's hand, then presents it to Pete with a desperate, greasy smirk, gold chain swinging. Benny stares at his oldest friend in shock, then slowly smiles. Distant sirens begin to echo through the garage.",
+        "dialogue": [
+          {
+            "speaker": "manny",
+            "line": "Pete, delete it and wipe my debt. Benny's nobody."
+          },
+          {
+            "speaker": "benny",
+            "line": "Too late, Manny. It was uploaded to the police an hour ago."
+          }
+        ]
+      },
+      {
+        "location": "an underground parking garage, concrete pillars, a black luxury car",
+        "characters": [
+          "lola",
+          "benny",
+          "pete"
+        ],
+        "visual": "Blue and red police lights flood the pillars. Pete stands still and calm as officers' silhouettes close in. Lola's cold composure cracks for the first time as she whispers to Benny. Behind them, the black car's rear window slides down to reveal Ava's sunglasses and gloved hand holding a glowing phone. Camera snaps to her calm smile.",
+        "dialogue": [
+          {
+            "speaker": "lola",
+            "line": "Benny, I never sent that recording."
+          },
+          {
+            "speaker": "benny",
+            "line": "Then who did?"
+          }
+        ]
+      }
+    ],
+    "video_file": "outputs/2026-12-10-1/short.mp4",
+    "date": "2026-12-10",
+    "video_id": "E3mRAn874Qw"
   }
 ]
