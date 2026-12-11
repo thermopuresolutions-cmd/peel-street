@@ -371,5 +371,104 @@
     "video_file": "outputs/2026-12-10-1/short.mp4",
     "date": "2026-12-10",
     "video_id": "E3mRAn874Qw"
+  },
+  {
+    "arc_id": "one-ring-three-women",
+    "arc_title": "One Ring, Three Women",
+    "part": 1,
+    "parts_total": 2,
+    "format": "love triangle: two characters discover they are dating the same person",
+    "title": "She Proposed to Him Live. So Did Her Rival's Ring (Part 1)",
+    "description": "Sasha thinks she's engaged to Manny until Gina shows up wearing a ring from the same man. Ten million people are watching live. Who do you think Manny really belongs to?",
+    "hashtags": [
+      "#shorts",
+      "#peelstreet",
+      "#drama",
+      "#lovetriangle",
+      "#plottwist",
+      "#animation"
+    ],
+    "summary": "At a rooftop party, Sasha, mid-livestream, learns Manny also proposed to Gina with an identical ring. Gina spots an inscription proving the ring belongs to Lola, who then appears and claims Manny stole it from her vault.",
+    "next_part_hook": "Why did Manny steal Lola's ring, what is Lola planning now that ten million viewers have seen it, and who gets to keep Manny?",
+    "scenes": [
+      {
+        "location": "a rooftop party with a pool, DJ booth and influencers",
+        "characters": [
+          "sasha",
+          "gina"
+        ],
+        "visual": "Neon-lit rooftop party at night. Sasha Strawberry films herself on her phone, glowing diamond ring held up to the lens, smiling at her followers. Gina Grape storms into frame in her leopard coat, holds up her own identical diamond ring inches from Sasha's face. The DJ music cuts out. Fast push-in on both rings, guests turning to stare.",
+        "dialogue": [
+          {
+            "speaker": "gina",
+            "line": "Take that ring off, sweetheart. Manny proposed to me last night."
+          },
+          {
+            "speaker": "sasha",
+            "line": "Impossible. He proposed to me live. Ten million witnesses."
+          }
+        ]
+      },
+      {
+        "location": "a rooftop party with a pool, DJ booth and influencers",
+        "characters": [
+          "manny",
+          "sasha",
+          "gina"
+        ],
+        "visual": "Manny Mango strolls out of the crowd holding two champagne glasses, smirking, then freezes mid-step when he sees both women side by side. The glasses tremble. Sasha swings her phone to film his face in tight close-up as sweat beads on his mango skin. Gina folds her arms and glares.",
+        "dialogue": [
+          {
+            "speaker": "sasha",
+            "line": "Manny, you have thirty seconds. I'm still live."
+          },
+          {
+            "speaker": "gina",
+            "line": "Make it twenty. I read lips faster than he lies."
+          }
+        ]
+      },
+      {
+        "location": "a rooftop party with a pool, DJ booth and influencers",
+        "characters": [
+          "gina",
+          "sasha",
+          "manny"
+        ],
+        "visual": "Gina snatches Sasha's hand, tilts the ring under a party light and squints through her cat-eye glasses. Extreme close-up on tiny engraved letters inside the band. Sasha's lashes flutter in shock. Manny backs toward the pool edge, forcing a nervous grin.",
+        "dialogue": [
+          {
+            "speaker": "gina",
+            "line": "There's an engraving inside. 'L plus M, forever.'"
+          },
+          {
+            "speaker": "sasha",
+            "line": "L? Manny, who is L?"
+          }
+        ]
+      },
+      {
+        "location": "a rooftop party with a pool, DJ booth and influencers",
+        "characters": [
+          "lola",
+          "manny",
+          "sasha"
+        ],
+        "visual": "The crowd parts. Lola Lemon walks in slowly in her white blazer and heels, expression ice-cold, one hand holding an empty open velvet ring box. She stops in front of Manny. Sasha's phone slowly turns toward her. Manny's smirk collapses. Dramatic slow push-in on Lola's eyes as city lights glitter behind her.",
+        "dialogue": [
+          {
+            "speaker": "lola",
+            "line": "That ring never left my vault, Manny. You stole it."
+          },
+          {
+            "speaker": "lola",
+            "line": "And ten million people just watched you wear the evidence."
+          }
+        ]
+      }
+    ],
+    "video_file": "outputs/2026-12-11-1/short.mp4",
+    "date": "2026-12-11",
+    "video_id": "8LAC5Q6hQxI"
   }
 ]
