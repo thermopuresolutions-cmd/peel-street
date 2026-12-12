@@ -470,5 +470,103 @@
     "video_file": "outputs/2026-12-11-1/short.mp4",
     "date": "2026-12-11",
     "video_id": "8LAC5Q6hQxI"
+  },
+  {
+    "arc_id": "one-ring-three-women",
+    "arc_title": "One Ring, Three Women",
+    "part": 2,
+    "parts_total": 2,
+    "format": "love triangle: two characters discover they are dating the same person",
+    "title": "Lola Set The Trap: Manny's Ring Was Never Real (Part 2)",
+    "description": "Ten million viewers watched Manny get caught with three women and one stolen ring, and Lola planned every second of it. Then Ava walked in and made the ring the least of his problems. Who is Ava really working for?",
+    "hashtags": [
+      "#shorts",
+      "#peelstreet",
+      "#drama",
+      "#revenge",
+      "#plottwist",
+      "#storytime"
+    ],
+    "summary": "Sasha keeps livestreaming as Lola reveals she let Manny steal the ring on purpose, so the theft and his triple proposal were caught live in front of ten million viewers. Police arrest Manny, but Ava takes the ring from Lola and says it was never hers, which shocks Lola.",
+    "next_part_hook": "If the ring was never Lola's, whose is it, what is really hidden inside it, and why does Ava have it now?",
+    "scenes": [
+      {
+        "location": "a rooftop party with a pool, DJ booth and influencers",
+        "characters": [
+          "sasha",
+          "manny"
+        ],
+        "visual": "Close-up on Sasha, her phone raised and the live-comment glow reflecting on her glossy strawberry face, furious but loving the attention. Manny stands in front of her sweating under the DJ lights, gold chain glinting, with panicked eyes. Guests crowd in around them, all filming. Slow push-in on Manny's face.",
+        "dialogue": [
+          {
+            "speaker": "sasha",
+            "line": "Ten million people just watched you propose to three women!"
+          },
+          {
+            "speaker": "manny",
+            "line": "Turn the camera off, Sasha. Now."
+          }
+        ]
+      },
+      {
+        "location": "a rooftop party with a pool, DJ booth and influencers",
+        "characters": [
+          "lola",
+          "manny",
+          "gina"
+        ],
+        "visual": "Lola walks through the parting crowd in her white blazer, the stolen ring held up between two gloved-free fingers, catching the light. Gina stands beside her with her sparkling water, theatrically thrilled. Manny backs toward the pool's edge. Camera circles Lola as she speaks coldly.",
+        "dialogue": [
+          {
+            "speaker": "lola",
+            "line": "Keep filming. He didn't steal my ring for love."
+          },
+          {
+            "speaker": "gina",
+            "line": "Oh, I'd pay good money for the rest of this."
+          }
+        ]
+      },
+      {
+        "location": "a rooftop party with a pool, DJ booth and influencers",
+        "characters": [
+          "lola",
+          "manny",
+          "sasha"
+        ],
+        "visual": "Lola steps nose to nose with Manny, calm and razor-sharp, while Sasha's phone lens pushes in on them. Manny's smirk collapses. In the background, the elevator doors open and uniformed police officers walk in, hands empty and holsters closed. Manny's eyes dart to the exit.",
+        "dialogue": [
+          {
+            "speaker": "lola",
+            "line": "I left the vault open, Manny. Theft, live, ten million witnesses."
+          },
+          {
+            "speaker": "manny",
+            "line": "You planned this?"
+          }
+        ]
+      },
+      {
+        "location": "a rooftop party with a pool, DJ booth and influencers",
+        "characters": [
+          "lola",
+          "ava"
+        ],
+        "visual": "Police lead Manny away in handcuffs through the stunned crowd while Lola watches with a satisfied, cold smile. Ava steps out of the shadows in her trench coat and sunglasses and gently plucks the ring from Lola's palm. Lola's smile freezes. Slow push-in on Lola's shocked face, neon city lights behind.",
+        "dialogue": [
+          {
+            "speaker": "ava",
+            "line": "Lovely performance, Lola. But that ring was never yours."
+          },
+          {
+            "speaker": "lola",
+            "line": "Then whose is it?"
+          }
+        ]
+      }
+    ],
+    "video_file": "outputs/2026-12-12-1/short.mp4",
+    "date": "2026-12-12",
+    "video_id": "NoGPo-V2O_c"
   }
 ]
