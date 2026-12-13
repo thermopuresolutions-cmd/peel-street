@@ -568,5 +568,99 @@
     "video_file": "outputs/2026-12-12-1/short.mp4",
     "date": "2026-12-12",
     "video_id": "NoGPo-V2O_c"
+  },
+  {
+    "arc_id": "pete-fake-pineapple",
+    "arc_title": "The Man Who Wasn't Pete Pineapple",
+    "part": 1,
+    "parts_total": 3,
+    "format": "secret identity: a character is not who everyone thought",
+    "title": "The Most Feared Man in Town Just Confessed He's a Fraud (Part 1)",
+    "description": "In court, Pete Pineapple swears he isn't Pete Pineapple, and then he drags Manny into it. Who is the judge really, and who do you think is behind it all?",
+    "hashtags": [
+      "#shorts",
+      "#peelstreet",
+      "#drama",
+      "#plottwist",
+      "#courtroom",
+      "#animation"
+    ],
+    "summary": "On trial, Pete confesses he stole the identity of the real Pete Pineapple, who he says died twenty years ago, and exposes that Manny carries the Pineapple name. Ava then announces the real Pete never died, and the judge's wig slips to reveal a spiky pineapple crown.",
+    "next_part_hook": "Why has the real Pete Pineapple been hiding as the judge, what is his connection to Manny's birth certificate, and what does he want from the fake Pete?",
+    "scenes": [
+      {
+        "location": "a courtroom with wooden benches and a stern judge",
+        "characters": [
+          "pete"
+        ],
+        "visual": "Wide shot of a packed courtroom, then a slow push-in on Pete Pineapple in handcuffs and a dark suit, rising calmly from the defendant's table. The gallery gasps, flash of a court sketch artist's pencil stopping mid-line, the stern judge on the raised bench frozen.",
+        "dialogue": [
+          {
+            "speaker": "pete",
+            "line": "Your Honor, I am not Pete Pineapple. I never was."
+          },
+          {
+            "speaker": "pete",
+            "line": "The real Pete died twenty years ago. I took his name."
+          }
+        ]
+      },
+      {
+        "location": "a courtroom with wooden benches and a stern judge",
+        "characters": [
+          "lola",
+          "pete"
+        ],
+        "visual": "Lola Lemon in her white blazer stands at the prosecution table, ice-cold eyes narrowing, pen frozen in her gloved-free hand. Over-the-shoulder shot between her and Pete, who gives a slow menacing smile and nods toward the gallery.",
+        "dialogue": [
+          {
+            "speaker": "lola",
+            "line": "Then who has owned half this city under that name?"
+          },
+          {
+            "speaker": "pete",
+            "line": "Ask the man who is sweating in your third row."
+          }
+        ]
+      },
+      {
+        "location": "a courtroom with wooden benches and a stern judge",
+        "characters": [
+          "manny",
+          "benny"
+        ],
+        "visual": "Gallery close-up on Manny Mango in a sharp suit, his smirk collapsing, sweat on his mango skin. Beside him, Benny Banana in his delivery uniform turns slowly, stunned. Camera snaps between their faces as the crowd murmurs.",
+        "dialogue": [
+          {
+            "speaker": "benny",
+            "line": "Manny, why does his name match the one on your birth certificate?"
+          },
+          {
+            "speaker": "manny",
+            "line": "Benny, shut up. Not here. Not now."
+          }
+        ]
+      },
+      {
+        "location": "a courtroom with wooden benches and a stern judge",
+        "characters": [
+          "ava"
+        ],
+        "visual": "The courtroom doors swing open. Ava Avocado in her black trench coat and sunglasses walks down the aisle and places a sealed envelope on the bench. Cut to the judge, who slowly lowers his gavel. His wig slips off, revealing a spiky pineapple crown. Gasps echo, dramatic slow-motion, camera pushes in on his cold eyes.",
+        "dialogue": [
+          {
+            "speaker": "ava",
+            "line": "The real Pete Pineapple never died."
+          },
+          {
+            "speaker": "ava",
+            "line": "He has been sitting on that bench all along."
+          }
+        ]
+      }
+    ],
+    "video_file": "outputs/2026-12-13-1/short.mp4",
+    "date": "2026-12-13",
+    "video_id": "HEZL9CtkW9w"
   }
 ]
