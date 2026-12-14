@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-14T00:22:04-05:00",
+  "at": "2026-12-14T02:11:20-05:00",
   "status": "partial",
-  "detail": "- Episode 1 failed: Expecting ',' delimiter: line 39 column 6 (char 3104)\n\nMonth spend: 13.64 $ / 65.0 $"
+  "detail": "- Episode 1 failed: No JSON object in model reply\n\nMonth spend: 13.67 $ / 65.0 $"
 }
