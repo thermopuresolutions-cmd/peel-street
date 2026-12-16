@@ -662,5 +662,99 @@
     "video_file": "outputs/2026-12-13-1/short.mp4",
     "date": "2026-12-13",
     "video_id": "HEZL9CtkW9w"
+  },
+  {
+    "arc_id": "pete-fake-pineapple",
+    "arc_title": "The Man Who Wasn't Pete Pineapple",
+    "part": 2,
+    "parts_total": 3,
+    "format": "secret identity: a character is not who everyone thought",
+    "title": "The Judge Was the Real Pete All Along (Part 2)",
+    "description": "The real Pete Pineapple stands in his own courtroom, and Manny's birth certificate changes everything. Then Ava drops a bomb nobody saw coming. Who do you think Manny's real father is?",
+    "hashtags": [
+      "#shorts",
+      "#peelstreet",
+      "#drama",
+      "#plottwist",
+      "#animatedseries",
+      "#storytime"
+    ],
+    "summary": "The judge throws off his robe and wig as the real Pete Pineapple, saying he hid on the bench for twenty years to watch the fake Pete fall. He shows a birth certificate naming Manny as his son and heir, until the fake Pete mocks him and Ava reveals she forged it.",
+    "next_part_hook": "Why did Ava forge Manny's birth certificate, who is Manny's real parent, and what happens to the fake Pete and the real Pete's empire?",
+    "scenes": [
+      {
+        "location": "a courtroom with wooden benches and a stern judge",
+        "characters": [
+          "pete",
+          "manny"
+        ],
+        "visual": "Low-angle dramatic shot. The pineapple-headed judge, wig on the floor, rips off his black robe to reveal a tailored dark suit and slams the gavel. Gasping spectators fill the benches. The fake Pete stands frozen in the dock in the background. Manny, in the front row, leaps to his feet with his mango face stunned. Slow push-in on the judge's scarred eyebrow.",
+        "dialogue": [
+          {
+            "speaker": "pete",
+            "line": "Twenty years I waited, thief. Today you give me back my name."
+          },
+          {
+            "speaker": "manny",
+            "line": "Pineapple is my name too! What is going on?"
+          }
+        ]
+      },
+      {
+        "location": "a courtroom with wooden benches and a stern judge",
+        "characters": [
+          "pete",
+          "manny"
+        ],
+        "visual": "The real Pete walks down from the bench, slow and calm, his shoes echoing on the wooden floor. He stops inches from Manny, who shifts uneasily and touches his gold chain. Behind them the fake Pete clenches his jaw. Shallow depth of field, tense cutaways between faces.",
+        "dialogue": [
+          {
+            "speaker": "pete",
+            "line": "I became the judge to watch him destroy himself."
+          },
+          {
+            "speaker": "manny",
+            "line": "And my birth certificate? Why does it say Pineapple?"
+          }
+        ]
+      },
+      {
+        "location": "a courtroom with wooden benches and a stern judge",
+        "characters": [
+          "pete",
+          "manny",
+          "ava"
+        ],
+        "visual": "Ava glides out of the crowd in her trench coat and gloves and hands the real Pete a yellowed folder. He opens it and holds up a certificate with a gold seal. Manny's smirk collapses as he reads it. Close-up on Manny's trembling hands, then a camera swing to the shocked crowd.",
+        "dialogue": [
+          {
+            "speaker": "pete",
+            "line": "Read the father's name, Manny. Everything he stole is yours."
+          }
+        ]
+      },
+      {
+        "location": "a courtroom with wooden benches and a stern judge",
+        "characters": [
+          "pete",
+          "ava",
+          "manny"
+        ],
+        "visual": "The fake Pete in the dock throws his head back and laughs coldly. Manny stares at Ava, who slowly lowers her sunglasses with a calm, knowing smile. The real Pete's confident face falls. Dramatic slow zoom on Ava as the courtroom lights flicker.",
+        "dialogue": [
+          {
+            "speaker": "pete",
+            "line": "Ask her who signed that certificate. It's a forgery."
+          },
+          {
+            "speaker": "ava",
+            "line": "I forged it. And you're all asking the wrong question."
+          }
+        ]
+      }
+    ],
+    "video_file": "outputs/2026-12-16-1/short.mp4",
+    "date": "2026-12-16",
+    "video_id": "qA66vC2hHbU"
   }
 ]
