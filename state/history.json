@@ -756,5 +756,103 @@
     "video_file": "outputs/2026-12-16-1/short.mp4",
     "date": "2026-12-16",
     "video_id": "qA66vC2hHbU"
+  },
+  {
+    "arc_id": "pete-fake-pineapple",
+    "arc_title": "The Man Who Wasn't Pete Pineapple",
+    "part": 3,
+    "parts_total": 3,
+    "format": "secret identity: a character is not who everyone thought",
+    "title": "Ava Forged It to Destroy Fake Pete, Then Manny's Mom Appears (Part 3)",
+    "description": "Ava's forged birth certificate was a trap, and the fake Pete walked straight into it. Now Manny inherits an empire and learns his real mother is behind a locked door. Who is waiting down there?",
+    "hashtags": [
+      "#shorts",
+      "#peelstreet",
+      "#drama",
+      "#plottwist",
+      "#storytime",
+      "#revenge"
+    ],
+    "summary": "Ava reveals she forged the birth certificate to bait the fake Pete into a recorded confession. He is dragged away, and the sealed will leaves the whole empire to Manny, not the real Pete. Ava then says Manny's real mother is behind the boiler room door and hands him the golden key.",
+    "next_part_hook": "Who is Manny's real mother behind the boiler room door, who is waiting down there with her, and why has Ava kept the key for thirty years?",
+    "scenes": [
+      {
+        "location": "a courtroom with wooden benches and a stern judge",
+        "characters": [
+          "manny",
+          "ava",
+          "pete"
+        ],
+        "visual": "Wide shot of the packed courtroom in uproar. Manny holds the forged certificate in a shaking hand, glaring at Ava. Ava stands calm in her trench coat and gloves. The fake Pete towers in the dock, jaw tight. The real Pete, in a half-removed judge's robe, stands frozen on the bench. Slow push-in on Ava's knowing smile.",
+        "dialogue": [
+          {
+            "speaker": "manny",
+            "line": "You forged my birth certificate. Why would you do that?"
+          },
+          {
+            "speaker": "ava",
+            "line": "Because two liars needed a reason to finally talk."
+          }
+        ]
+      },
+      {
+        "location": "a courtroom with wooden benches and a stern judge",
+        "characters": [
+          "pete",
+          "ava"
+        ],
+        "visual": "Close-up on the fake Pete, sweat on his spiky crown, as he slams his fist on the dock rail and shouts. Cut to Ava lifting a tiny silver recorder from her coat pocket, its red light blinking. Gasps from the crowd, camera whip-pans across shocked faces.",
+        "dialogue": [
+          {
+            "speaker": "pete",
+            "line": "I buried his name and built this city. I'd do it again!"
+          },
+          {
+            "speaker": "ava",
+            "line": "Thank you, Pete. The court heard every word."
+          }
+        ]
+      },
+      {
+        "location": "a courtroom with wooden benches and a stern judge",
+        "characters": [
+          "pete",
+          "ava",
+          "manny"
+        ],
+        "visual": "Bailiffs in uniform escort the fake Pete out in handcuffs, his crown drooping, as he stares back in disbelief. Ava hands the real Pete a sealed envelope; he opens it and his face falls. Manny watches, stunned. The camera tilts up as city lights flare through the courtroom windows.",
+        "dialogue": [
+          {
+            "speaker": "ava",
+            "line": "The sealed will names one heir to the entire empire."
+          },
+          {
+            "speaker": "manny",
+            "line": "Don't tell me it's me."
+          }
+        ]
+      },
+      {
+        "location": "a courtroom with wooden benches and a stern judge",
+        "characters": [
+          "ava",
+          "manny"
+        ],
+        "visual": "The courtroom has emptied and the lights are dim. Ava presses a tiny golden key into Manny's palm, the same key from the boiler room. Manny stares at it, his smirk gone. Slow dolly in on his wide eyes as a faint golden glow reflects off the key. Final freeze on Ava's calm smile.",
+        "dialogue": [
+          {
+            "speaker": "ava",
+            "line": "Your real mother is behind the boiler room door."
+          },
+          {
+            "speaker": "ava",
+            "line": "She's waited thirty years, Manny. And she isn't alone."
+          }
+        ]
+      }
+    ],
+    "video_file": "outputs/2026-12-17-1/short.mp4",
+    "date": "2026-12-17",
+    "video_id": "VJZJdUhSUNk"
   }
 ]
