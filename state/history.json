@@ -854,5 +854,103 @@
     "video_file": "outputs/2026-12-17-1/short.mp4",
     "date": "2026-12-17",
     "video_id": "VJZJdUhSUNk"
+  },
+  {
+    "arc_id": "gina-last-supper",
+    "arc_title": "The Night Gina's Table Fell",
+    "part": 1,
+    "parts_total": 2,
+    "format": "revenge served cold: a humiliated character turns the tables",
+    "title": "Gina Sells Secrets. Tonight Hers Goes on the Menu (Part 1)",
+    "description": "Lola storms the hottest restaurant in town to destroy the gossip queen who sold her secret. But Gina has been recording every table for years. Who do you think is bluffing?",
+    "hashtags": [
+      "#shorts",
+      "#peelstreet",
+      "#drama",
+      "#revenge",
+      "#plottwist",
+      "#animation"
+    ],
+    "summary": "Lola crashes Gina's packed restaurant and exposes that Gina never owned it, with an eviction notice due at midnight. Gina turns the tables by revealing every table is wired and plays a recording of Lola plotting to burn the place down, but Lola swears the voice isn't hers and Ava appears claiming she made it.",
+    "next_part_hook": "Why did Ava fake Lola's voice, who really bought Gina's restaurant, and what is on the recording Ava is about to play?",
+    "scenes": [
+      {
+        "location": "Gina's upscale restaurant, candlelight, crowded tables, waiters",
+        "characters": [
+          "lola",
+          "gina"
+        ],
+        "visual": "Crowded candlelit restaurant. Lola in her white blazer marches through the tables and slams a sealed folder onto Gina's center table. Gina, in her leopard coat, freezes with her sparkling water halfway to her lips. Guests turn their heads. Fast push-in on Lola's icy glare, shallow depth of field.",
+        "dialogue": [
+          {
+            "speaker": "lola",
+            "line": "Gina, you sold my secret. Tonight, the whole room buys yours."
+          },
+          {
+            "speaker": "gina",
+            "line": "Darling, I don't have secrets. I sell them."
+          }
+        ]
+      },
+      {
+        "location": "Gina's upscale restaurant, candlelight, crowded tables, waiters",
+        "characters": [
+          "lola",
+          "gina",
+          "sasha"
+        ],
+        "visual": "Lola opens the folder and slides out an eviction notice with a heavy gold seal. Gina's cat-eye glasses catch the candlelight as she reads. In the background, Sasha raises her phone to livestream, grinning. Guests whisper and gasp. Camera tracks from the paper to Gina's trembling glass.",
+        "dialogue": [
+          {
+            "speaker": "lola",
+            "line": "You never owned this place. Midnight, you're out on the street."
+          },
+          {
+            "speaker": "sasha",
+            "line": "Ten million people are watching you lose everything, babe!"
+          }
+        ]
+      },
+      {
+        "location": "Gina's upscale restaurant, candlelight, crowded tables, waiters",
+        "characters": [
+          "gina",
+          "lola"
+        ],
+        "visual": "Gina's shock melts into a slow, wicked smile. She stands and taps her glass with a fork. The room goes silent. Waiters step back and a hidden speaker rises from the center of the table. Lola's confident expression flickers for the first time. Slow dramatic dolly around Gina.",
+        "dialogue": [
+          {
+            "speaker": "gina",
+            "line": "Every table here has been wired for ten years, sweetheart."
+          },
+          {
+            "speaker": "gina",
+            "line": "Let's hear what you whispered at table nine."
+          }
+        ]
+      },
+      {
+        "location": "Gina's upscale restaurant, candlelight, crowded tables, waiters",
+        "characters": [
+          "lola",
+          "gina",
+          "ava"
+        ],
+        "visual": "The speaker crackles with a voice that sounds exactly like Lola, plotting to burn the restaurant down. The guests gasp and turn to stare at Lola, who goes pale. At the entrance, Ava in her black trench coat and sunglasses leans against the doorframe, holding a tiny silver recorder. Camera snaps to Ava's calm smile.",
+        "dialogue": [
+          {
+            "speaker": "lola",
+            "line": "That's not my voice. I never said that!"
+          },
+          {
+            "speaker": "ava",
+            "line": "Correct. I said it. Wait until you hear what's next."
+          }
+        ]
+      }
+    ],
+    "video_file": "outputs/2026-12-18-1/short.mp4",
+    "date": "2026-12-18",
+    "video_id": "oIczPv1x_2A"
   }
 ]
