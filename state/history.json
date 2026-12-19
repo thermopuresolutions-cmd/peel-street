@@ -952,5 +952,104 @@
     "video_file": "outputs/2026-12-18-1/short.mp4",
     "date": "2026-12-18",
     "video_id": "oIczPv1x_2A"
+  },
+  {
+    "arc_id": "gina-last-supper",
+    "arc_title": "The Night Gina's Table Fell",
+    "part": 2,
+    "parts_total": 2,
+    "format": "revenge served cold: a humiliated character turns the tables",
+    "title": "Gina Played the Tape. It Destroyed Her Instead (Part 2)",
+    "description": "Ava faked Lola's voice to trap the gossip queen in front of her own guests. The real owner of the restaurant just walked in, and the deed hides a secret. Who do you think Manny's mother is?",
+    "hashtags": [
+      "#shorts",
+      "#peelstreet",
+      "#drama",
+      "#plottwist",
+      "#revenge",
+      "#animatedseries"
+    ],
+    "summary": "Ava reveals she faked Lola's voice so Gina would publicly play her illegal wiretaps, then plays the real recording of Gina selling her guests' secrets. Benny walks in as the secret new owner of the building and evicts Gina at midnight, but the deed is signed by Manny's long-vanished mother.",
+    "next_part_hook": "",
+    "scenes": [
+      {
+        "location": "Gina's upscale restaurant, candlelight, crowded tables, waiters",
+        "characters": [
+          "ava",
+          "gina",
+          "lola"
+        ],
+        "visual": "Slow push-in on Ava standing calmly between candlelit tables in her trench coat and gloves, a small silver recorder in her hand. Gina, frozen with her sparkling water glass trembling, stares in horror. Lola watches with narrowed, suspicious eyes. Diners hold up phones in the background.",
+        "dialogue": [
+          {
+            "speaker": "ava",
+            "line": "I faked Lola's voice so you'd play it for everyone."
+          },
+          {
+            "speaker": "gina",
+            "line": "You made me confess my own wiretaps!"
+          }
+        ]
+      },
+      {
+        "location": "Gina's upscale restaurant, candlelight, crowded tables, waiters",
+        "characters": [
+          "ava",
+          "gina"
+        ],
+        "visual": "Ava presses play on the recorder and the room goes silent. Close-ups of shocked diners lowering their forks, a senator-type fruit turning pale at a table. Gina lunges for the recorder but a waiter blocks her. Dramatic low-angle on Ava's calm smile.",
+        "dialogue": [
+          {
+            "speaker": "ava",
+            "line": "Here is the real recording. Every secret you sold, Gina."
+          },
+          {
+            "speaker": "gina",
+            "line": "Turn it off! The owner can never hear that!"
+          }
+        ]
+      },
+      {
+        "location": "Gina's upscale restaurant, candlelight, crowded tables, waiters",
+        "characters": [
+          "benny",
+          "gina",
+          "lola"
+        ],
+        "visual": "The heavy front doors swing open. Benny walks in wearing his delivery uniform and cap, holding a leather folder with a gold seal. The crowd parts. Gina's jaw drops, Lola is stunned and furious that she was beaten to it. Camera whip-pans from Gina to Benny's steady, confident face.",
+        "dialogue": [
+          {
+            "speaker": "benny",
+            "line": "Seven years delivering to your back door. I own this building now."
+          },
+          {
+            "speaker": "lola",
+            "line": "Benny? You outbid me?"
+          }
+        ]
+      },
+      {
+        "location": "Gina's upscale restaurant, candlelight, crowded tables, waiters",
+        "characters": [
+          "ava",
+          "gina",
+          "benny"
+        ],
+        "visual": "A grand clock strikes midnight. Waiters quietly remove Gina's reserved sign as Benny lays the deed on the table. Ava taps a faded handwritten signature at the bottom with her gloved finger. Gina leans in, her cat-eye glasses slipping, her face draining of color. Slow dolly in on the signature as candles flicker.",
+        "dialogue": [
+          {
+            "speaker": "ava",
+            "line": "Read the signature, Gina. Whose name is that?"
+          },
+          {
+            "speaker": "gina",
+            "line": "Manny's mother. She vanished thirty years ago."
+          }
+        ]
+      }
+    ],
+    "video_file": "outputs/2026-12-19-1/short.mp4",
+    "date": "2026-12-19",
+    "video_id": "LnHhmu09gus"
   }
 ]
