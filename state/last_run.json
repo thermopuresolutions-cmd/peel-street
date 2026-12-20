@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-20T08:16:46-05:00",
+  "at": "2026-12-20T10:28:34-05:00",
   "status": "partial",
-  "detail": "- Episode 1 failed: Expecting ',' delimiter: line 30 column 6 (char 2347)\n\nMonth spend: 21.09 $ / 65.0 $"
+  "detail": "- Episode 1 failed: Expecting ',' delimiter: line 39 column 6 (char 3013)\n\nMonth spend: 21.12 $ / 65.0 $"
 }
