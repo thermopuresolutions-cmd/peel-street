@@ -1051,5 +1051,98 @@
     "video_file": "outputs/2026-12-19-1/short.mp4",
     "date": "2026-12-19",
     "video_id": "LnHhmu09gus"
+  },
+  {
+    "arc_id": "sasha-wedding-live",
+    "arc_title": "Live at the Wrong Wedding",
+    "part": 1,
+    "parts_total": 2,
+    "format": "public humiliation: a secret exposed in front of everyone (wedding, party, livestream)",
+    "title": "She Went Live to Ruin His Wedding… Then It Backfired (Part 1)",
+    "description": "Sasha livestreamed to destroy Manny's wedding, but the bride had a secret of her own. Who deserved to be exposed more: Sasha, Manny or the bride?",
+    "hashtags": [
+      "#shorts",
+      "#peelstreet",
+      "#drama",
+      "#plottwist",
+      "#wedding",
+      "#animation"
+    ],
+    "summary": "Sasha storms Manny's wedding live to expose the veiled bride, who turns out to be Gina, marrying him for his new empire. Gina plays a voicemail proving most of Sasha's ten million followers are bought bots, and the guests mock her live, until Sasha says she filmed what is behind the boiler room door.",
+    "next_part_hook": "What did Sasha film behind the boiler room door, why does Manny panic, and will she air it to win her audience back?",
+    "scenes": [
+      {
+        "location": "a glamorous wedding venue with white flowers and guests",
+        "characters": [
+          "sasha",
+          "manny"
+        ],
+        "visual": "Wide shot down a white-flower aisle. Sasha Strawberry bursts through the double doors in a pink designer outfit, holding her phone high, filming. Guests gasp and turn. At the altar Manny Mango stands in a black tuxedo beside a veiled bride. Fast push-in on Sasha's furious face.",
+        "dialogue": [
+          {
+            "speaker": "sasha",
+            "line": "Stop the wedding! This bride is marrying Manny for his stolen empire!"
+          }
+        ]
+      },
+      {
+        "location": "a glamorous wedding venue with white flowers and guests",
+        "characters": [
+          "manny",
+          "sasha"
+        ],
+        "visual": "Medium shot of Manny, calm and smirking, adjusting his cufflinks. He gestures toward Sasha's phone. Guests lift their own phones to film. Sasha's confident smile falters as she glances at the phone's glowing screen.",
+        "dialogue": [
+          {
+            "speaker": "manny",
+            "line": "Sasha, sweetheart, you're live. Ten million people are watching you humiliate yourself."
+          },
+          {
+            "speaker": "sasha",
+            "line": "Good. Let them see her face!"
+          }
+        ]
+      },
+      {
+        "location": "a glamorous wedding venue with white flowers and guests",
+        "characters": [
+          "gina",
+          "sasha"
+        ],
+        "visual": "The bride lifts her veil in a slow dramatic reveal: Gina Grape in a leopard-print wedding gown with cat-eye glasses, holding a glass of sparkling water and a phone. She plays a voicemail aloud. Sasha freezes, mouth open. Guests laugh and whisper.",
+        "dialogue": [
+          {
+            "speaker": "gina",
+            "line": "Yes, it's me. And darling, nine million of your followers are bots."
+          },
+          {
+            "speaker": "sasha",
+            "line": "That voicemail was private! Where did you get that?"
+          }
+        ]
+      },
+      {
+        "location": "a glamorous wedding venue with white flowers and guests",
+        "characters": [
+          "sasha",
+          "manny",
+          "gina"
+        ],
+        "visual": "Close-up on Sasha's phone showing the live viewer count draining as the guests jeer and laugh. Sasha's eyes narrow and her smile turns cold and dangerous. She slowly lowers the phone toward Manny. Manny's smirk collapses into fear. Gina's glass stops halfway to her lips.",
+        "dialogue": [
+          {
+            "speaker": "sasha",
+            "line": "Fine. Then I'll air what I filmed behind the boiler room door."
+          },
+          {
+            "speaker": "manny",
+            "line": "You went down there? Turn that camera off. Now."
+          }
+        ]
+      }
+    ],
+    "video_file": "outputs/2026-12-22-1/short.mp4",
+    "date": "2026-12-22",
+    "video_id": "VAGhEZCOq9w"
   }
 ]
