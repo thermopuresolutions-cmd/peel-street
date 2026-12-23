@@ -1144,5 +1144,102 @@
     "video_file": "outputs/2026-12-22-1/short.mp4",
     "date": "2026-12-22",
     "video_id": "VAGhEZCOq9w"
+  },
+  {
+    "arc_id": "sasha-wedding-live",
+    "arc_title": "Live at the Wrong Wedding",
+    "part": 2,
+    "parts_total": 2,
+    "format": "public humiliation: a secret exposed in front of everyone (wedding, party, livestream)",
+    "title": "She Filmed Manny's Darkest Secret Live (Part 2)",
+    "description": "Sasha airs what she filmed behind the boiler room door, in front of the whole wedding and millions of viewers. Who really locked that door, and is Ava family? Tell us your theory!",
+    "hashtags": [
+      "#shorts",
+      "#peelstreet",
+      "#drama",
+      "#plottwist",
+      "#animation",
+      "#storytime"
+    ],
+    "summary": "Sasha livestreams her footage from behind the boiler room door, which shows Manny's voice ordering his own mother locked away until the empire is signed to him. The guests turn on Manny and Gina leaves, then Ava walks in with the freed mother and calls Manny her brother.",
+    "next_part_hook": "",
+    "scenes": [
+      {
+        "location": "a glamorous wedding venue with white flowers and guests",
+        "characters": [
+          "sasha",
+          "manny"
+        ],
+        "visual": "Close-up on Sasha holding her phone high, her live viewer count glowing on the screen, a defiant smile. Manny in his black silk tuxedo shirt rushes toward her, sweat on his mango forehead, the guests frozen behind him. Slow push-in on his panicked eyes.",
+        "dialogue": [
+          {
+            "speaker": "sasha",
+            "line": "Ten million watching, Manny. Let's see what you locked behind that door."
+          },
+          {
+            "speaker": "manny",
+            "line": "Turn that phone off. Please. Name your price."
+          }
+        ]
+      },
+      {
+        "location": "a glamorous wedding venue with white flowers and guests",
+        "characters": [
+          "gina",
+          "manny",
+          "sasha"
+        ],
+        "visual": "Gina rips off her veil, cat-eye glasses flashing, and corners Manny between the white flower arches. Manny frantically holds out his gold watch like a bribe. Sasha steps back and raises her phone toward a huge wedding video screen, with a cold smile.",
+        "dialogue": [
+          {
+            "speaker": "gina",
+            "line": "Price? Manny, what exactly is down there?"
+          },
+          {
+            "speaker": "sasha",
+            "line": "You called my followers fake. Watch them arrive."
+          }
+        ]
+      },
+      {
+        "location": "a glamorous wedding venue with white flowers and guests",
+        "characters": [
+          "manny",
+          "sasha"
+        ],
+        "visual": "The giant screen shows shaky night footage of the boiler room: a heavy door, an elderly mango woman's silhouette banging faintly from inside, while Manny's voice plays over it. In the foreground, guests gasp, hands over their mouths, phones raised. Manny collapses to his knees as the viewer count shoots up on Sasha's phone.",
+        "dialogue": [
+          {
+            "speaker": "manny",
+            "line": "Keep her down there until the empire is signed to me."
+          },
+          {
+            "speaker": "sasha",
+            "line": "Eleven million. Real ones. Say hi to your mother, everyone."
+          }
+        ]
+      },
+      {
+        "location": "a glamorous wedding venue with white flowers and guests",
+        "characters": [
+          "ava",
+          "manny"
+        ],
+        "visual": "The big wedding doors swing open. Ava stands in the light in her black trench coat, gently holding the arm of an elderly red-orange mango woman with a small leaf on her head. Ava slowly removes her sunglasses to reveal eyes just like Manny's. Manny stares up from the floor, stunned. Slow dolly in on Ava's calm smile.",
+        "dialogue": [
+          {
+            "speaker": "ava",
+            "line": "Hello, brother. Mama is free. Now ask her who locked that door."
+          },
+          {
+            "speaker": "manny",
+            "line": "Brother? Ava... what have you done?"
+          }
+        ]
+      }
+    ],
+    "video_file": "outputs/2026-12-23-1/short.mp4",
+    "date": "2026-12-23",
+    "video_id": "o7wn6aHCGQw"
   }
 ]
