@@ -1241,5 +1241,102 @@
     "video_file": "outputs/2026-12-23-1/short.mp4",
     "date": "2026-12-23",
     "video_id": "o7wn6aHCGQw"
+  },
+  {
+    "arc_id": "lola-jet-collection",
+    "arc_title": "Thirty Thousand Feet of Debt",
+    "part": 1,
+    "parts_total": 2,
+    "format": "debt collector: someone comes to collect what they are owed",
+    "title": "She Collected Manny's Debt 30,000 Feet in the Air (Part 1)",
+    "description": "Manny thought he escaped with the empire, but Lola was waiting on his private jet with the bill. Then the cockpit door opened and the pilot wasn't hers. Who is flying this plane?",
+    "hashtags": [
+      "#shorts",
+      "#peelstreet",
+      "#drama",
+      "#plottwist",
+      "#revenge",
+      "#animation"
+    ],
+    "summary": "Manny flees the city on his private jet with the inherited empire's cash, but Lola is already aboard and says she has come to collect a debt, since the plane is hers. His suitcase of cash turns out to hold only a delivery receipt signed by Benny, and then the cockpit opens to reveal Ava as the pilot, which Lola did not plan.",
+    "next_part_hook": "Why is Ava flying the jet, where is she taking Manny and Lola, and what is the real debt Manny owes?",
+    "scenes": [
+      {
+        "location": "a private jet cabin with leather seats",
+        "characters": [
+          "manny",
+          "lola"
+        ],
+        "visual": "Close on Manny in his open black silk shirt, grinning, a leather suitcase beside him on a cream leather seat. The camera slowly pulls back to reveal Lola sitting calmly across the aisle in her white blazer, legs crossed, a thin legal folder on her knee. Manny's smirk collapses. Warm cabin light, clouds and night sky in the oval windows.",
+        "dialogue": [
+          {
+            "speaker": "lola",
+            "line": "Welcome aboard, Manny. This plane is mine, and so are you."
+          },
+          {
+            "speaker": "manny",
+            "line": "I just inherited an empire. I owe you nothing."
+          }
+        ]
+      },
+      {
+        "location": "a private jet cabin with leather seats",
+        "characters": [
+          "manny",
+          "lola"
+        ],
+        "visual": "Lola slides the folder across the polished table with one gloss-nailed finger. Manny snatches it, eyes scanning, eyebrows rising, sweat beading on his mango skin. Close-up on a signature line and a heavy red stamp. Lola stays perfectly still, one earring swinging with the turbulence.",
+        "dialogue": [
+          {
+            "speaker": "lola",
+            "line": "Every forged signature you ever used was billed to me."
+          },
+          {
+            "speaker": "lola",
+            "line": "Three hundred million. We landed on that number an hour ago."
+          }
+        ]
+      },
+      {
+        "location": "a private jet cabin with leather seats",
+        "characters": [
+          "manny",
+          "lola"
+        ],
+        "visual": "Manny laughs nervously, hoists the suitcase onto the table and snaps it open, expecting stacks of cash. The case is empty except for one crumpled delivery receipt. Camera pushes in on the receipt and Benny's shaky signature. Manny stares in disbelief while Lola gives a thin, cold smile.",
+        "dialogue": [
+          {
+            "speaker": "manny",
+            "line": "Where is my money? That was every cent!"
+          },
+          {
+            "speaker": "lola",
+            "line": "Benny delivered it. To the right address. Mine."
+          }
+        ]
+      },
+      {
+        "location": "a private jet cabin with leather seats",
+        "characters": [
+          "manny",
+          "lola",
+          "ava"
+        ],
+        "visual": "Manny lunges up in rage. The cockpit door swings open behind him. Ava stands in the doorway in a pilot's captain jacket over her black trench coat, leather gloves on, calm smile, sunglasses on. Lola's icy composure cracks for the first time as her eyes go wide. Slow dramatic push-in on Ava, with clouds streaking past the window.",
+        "dialogue": [
+          {
+            "speaker": "lola",
+            "line": "I didn't hire a pilot."
+          },
+          {
+            "speaker": "ava",
+            "line": "Captain Ava speaking. Nobody leaves until I collect what's mine."
+          }
+        ]
+      }
+    ],
+    "video_file": "outputs/2026-12-24-1/short.mp4",
+    "date": "2026-12-24",
+    "video_id": "MjxQ9ti4ANo"
   }
 ]
