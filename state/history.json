@@ -1338,5 +1338,104 @@
     "video_file": "outputs/2026-12-24-1/short.mp4",
     "date": "2026-12-24",
     "video_id": "MjxQ9ti4ANo"
+  },
+  {
+    "arc_id": "lola-jet-collection",
+    "arc_title": "Thirty Thousand Feet of Debt",
+    "part": 2,
+    "parts_total": 2,
+    "format": "debt collector: someone comes to collect what they are owed",
+    "title": "Manny's Sister Is Flying the Plane... Where Are They Going? (Part 2)",
+    "description": "Manny thought he escaped with the empire, but his sister is at the controls and his ex-fiancée is holding the paperwork. The real debt finally comes due at thirty thousand feet. Who do you think hired Lola in the first place?",
+    "hashtags": [
+      "#shorts",
+      "#peelstreet",
+      "#drama",
+      "#plottwist",
+      "#revenge",
+      "#animatedseries"
+    ],
+    "summary": "Ava tells Manny the real debt is the name and fortune he stole from their mother. Lola's legal trap is outplayed by Ava's original documents, and Manny signs the empire back. When the jet lands, Manny's mother boards and asks Lola to tell him who really paid her to get engaged to him.",
+    "next_part_hook": "",
+    "scenes": [
+      {
+        "location": "a private jet cabin with leather seats",
+        "characters": [
+          "manny",
+          "ava",
+          "lola"
+        ],
+        "visual": "Turbulence rattles the luxury cabin. Manny, gripping the cockpit doorframe with his silk shirt rumpled, shouts at Ava in the pilot seat. Her gloved hands stay calm on the controls while city lights shrink far below. Lola sits behind him with crossed legs and a leather folder on her lap. Slow push-in on Manny's panicked mango face.",
+        "dialogue": [
+          {
+            "speaker": "manny",
+            "line": "Sister, turn this plane around! Where are you taking me?"
+          },
+          {
+            "speaker": "ava",
+            "line": "Thirty years ago, you sold our mother's name. That's your debt."
+          }
+        ]
+      },
+      {
+        "location": "a private jet cabin with leather seats",
+        "characters": [
+          "lola",
+          "ava"
+        ],
+        "visual": "Lola stands and slaps a thick contract onto the leather table, her lemon face razor-sharp, gold earrings swinging. Ava watches her over her shoulder in the cockpit mirror, wearing a calm knowing smile and sunglasses. Over-the-shoulder shot with cold blue cabin lighting.",
+        "dialogue": [
+          {
+            "speaker": "lola",
+            "line": "I bought every debt he owes. Legally, Manny belongs to me."
+          },
+          {
+            "speaker": "ava",
+            "line": "You bought copies, Lola. I kept the originals."
+          }
+        ]
+      },
+      {
+        "location": "a private jet cabin with leather seats",
+        "characters": [
+          "manny",
+          "ava",
+          "lola"
+        ],
+        "visual": "Ava slides an old yellowed document through the cockpit door. Manny's trembling hand takes a gold pen while sweat beads on his mango skin. Lola's smirk fades as she reads the page upside down. Tight cuts between the pen, the document and the three faces.",
+        "dialogue": [
+          {
+            "speaker": "ava",
+            "line": "Sign the empire back to Mother, or we land where police wait."
+          },
+          {
+            "speaker": "manny",
+            "line": "Fine! Take it all. Just don't land there!"
+          }
+        ]
+      },
+      {
+        "location": "a private jet cabin with leather seats",
+        "characters": [
+          "manny",
+          "lola",
+          "ava"
+        ],
+        "visual": "The jet lands on a dark, empty runway. The cabin door opens to fog and headlights, and a silhouette of an elegant older woman climbs the stairs, her face hidden in shadow. Manny freezes. Lola goes pale for the first time ever. Ava smiles from the cockpit doorway. Slow zoom on Lola's shaking lemon face.",
+        "dialogue": [
+          {
+            "speaker": "ava",
+            "line": "Mother, he signed. Now ask Lola who paid her."
+          },
+          {
+            "speaker": "lola",
+            "line": "I... I can explain everything. Please, not in front of him."
+          }
+        ]
+      }
+    ],
+    "video_file": "outputs/2026-12-25-1/short.mp4",
+    "date": "2026-12-25",
+    "video_id": "LhBGUEzfFIs"
   }
 ]
