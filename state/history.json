@@ -1437,5 +1437,102 @@
     "video_file": "outputs/2026-12-25-1/short.mp4",
     "date": "2026-12-25",
     "video_id": "LhBGUEzfFIs"
+  },
+  {
+    "arc_id": "pete-mirror-witness",
+    "arc_title": "The Witness Behind the Mirror",
+    "part": 1,
+    "parts_total": 2,
+    "format": "betrayal reveal: someone close is exposed as the traitor",
+    "title": "Pete Knows Who Sold Him Out... And It's Not Who You Think (Part 1)",
+    "description": "Locked in an interrogation room, the fake Pete Pineapple says one person betrayed him, and Gina thinks it's her. Who do YOU think is behind the mirror?",
+    "hashtags": [
+      "#shorts",
+      "#peelstreet",
+      "#drama",
+      "#betrayal",
+      "#plottwist",
+      "#animatedseries"
+    ],
+    "summary": "In a police interrogation room, the fake Pete tells Gina one of his own sold him out, and she swears she only sold gossip. Pete plays the anonymous tip and names Benny as the voice, and Benny steps through the door as the star witness, then says someone told him to testify.",
+    "next_part_hook": "Who told Benny to testify, why does Pete's calm finally crack, and what does Benny's testimony reveal that nobody expected?",
+    "scenes": [
+      {
+        "location": "a police interrogation room with a one-way mirror",
+        "characters": [
+          "pete",
+          "gina"
+        ],
+        "visual": "Close, tense shot of Pete Pineapple in handcuffs at a steel table under a hard overhead light, calm and menacing. Gina Grape sits opposite in her leopard coat, clutching her sparkling water. Slow push-in on Pete's scarred eyebrow as he stares straight at her. Reflections of both glimmer in the large one-way mirror.",
+        "dialogue": [
+          {
+            "speaker": "pete",
+            "line": "Someone sold me to the police, Gina. Tonight, I learn who."
+          },
+          {
+            "speaker": "gina",
+            "line": "I sell gossip, Pete. Never men like you. I'm not stupid."
+          }
+        ]
+      },
+      {
+        "location": "a police interrogation room with a one-way mirror",
+        "characters": [
+          "pete",
+          "gina"
+        ],
+        "visual": "Pete slowly slides a small recorder across the table with one big finger. Gina's cat-eye glasses catch the light as her purple head tilts, suspicious. Camera cuts between his unblinking stare and her nervous hands. Behind her, a shadow moves behind the mirror.",
+        "dialogue": [
+          {
+            "speaker": "pete",
+            "line": "The tip came as a call. Listen carefully to the voice."
+          },
+          {
+            "speaker": "gina",
+            "line": "That voice is nervous, fast, and... way too polite."
+          }
+        ]
+      },
+      {
+        "location": "a police interrogation room with a one-way mirror",
+        "characters": [
+          "pete",
+          "gina",
+          "benny"
+        ],
+        "visual": "Pete's jaw tightens and he leans forward, chains clinking. Gina gasps, hand over her glossy lips. The interrogation room door swings open and Benny Banana walks in, no longer in his delivery uniform but in a crisp new suit, holding a thick folder. Dramatic low-angle shot of Benny framed in the doorway light.",
+        "dialogue": [
+          {
+            "speaker": "pete",
+            "line": "Benny Banana. The delivery boy. You were the voice."
+          },
+          {
+            "speaker": "benny",
+            "line": "Not a delivery boy anymore, Pete. I'm the star witness."
+          }
+        ]
+      },
+      {
+        "location": "a police interrogation room with a one-way mirror",
+        "characters": [
+          "pete",
+          "benny"
+        ],
+        "visual": "Benny sets the folder down with shaking hands but steady eyes. Pete's calm finally cracks, his spiky crown seeming to bristle. In the mirror's reflection, a figure in a black trench coat and sunglasses is faintly visible, watching. Slow zoom on Benny glancing at the mirror and swallowing hard.",
+        "dialogue": [
+          {
+            "speaker": "pete",
+            "line": "Who put you up to this? Say the name."
+          },
+          {
+            "speaker": "benny",
+            "line": "Nobody put me up to it, Pete. She just made me ready."
+          }
+        ]
+      }
+    ],
+    "video_file": "outputs/2026-12-27-1/short.mp4",
+    "date": "2026-12-27",
+    "video_id": "hirNrIA_CIA"
   }
 ]
