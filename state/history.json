@@ -1534,5 +1534,105 @@
     "video_file": "outputs/2026-12-27-1/short.mp4",
     "date": "2026-12-27",
     "video_id": "hirNrIA_CIA"
+  },
+  {
+    "arc_id": "pete-mirror-witness",
+    "arc_title": "The Witness Behind the Mirror",
+    "part": 2,
+    "parts_total": 2,
+    "format": "betrayal reveal: someone close is exposed as the traitor",
+    "title": "The Boss Who Ruled Pete Pineapple Walks In (Part 2)",
+    "description": "Benny's testimony cracks Pete's calm, and the person who told him to talk finally steps out from behind the mirror. Ava's secret boss is revealed. Did you see this coming?",
+    "hashtags": [
+      "#shorts",
+      "#peelstreet",
+      "#drama",
+      "#plottwist",
+      "#animatedseries",
+      "#telenovela"
+    ],
+    "summary": "Benny testifies that every payment he delivered for Pete went to one hidden trust, and Pete's calm shatters as Gina watches. Ava enters and says the trust's owner told Benny to testify, and Manny's mother walks in as the true boss Ava has always worked for.",
+    "next_part_hook": "",
+    "scenes": [
+      {
+        "location": "a police interrogation room with a one-way mirror",
+        "characters": [
+          "pete",
+          "benny",
+          "gina"
+        ],
+        "visual": "Tight close-up on Pete's scarred eyebrow as he leans across the steel table toward Benny, who sits nervously in his delivery uniform clutching a battered notebook. Gina sits at the edge of the frame, clutching her sparkling water. Harsh overhead light, slow push-in on Pete.",
+        "dialogue": [
+          {
+            "speaker": "pete",
+            "line": "Who told you to testify, Benny? Give me the name."
+          },
+          {
+            "speaker": "benny",
+            "line": "Nobody had to. I delivered every envelope you ever sent."
+          }
+        ]
+      },
+      {
+        "location": "a police interrogation room with a one-way mirror",
+        "characters": [
+          "benny",
+          "pete",
+          "gina"
+        ],
+        "visual": "Benny opens the notebook and slides it across the table, pages crammed with dates and addresses. Pete's jaw tightens and a bead of sweat runs down his pineapple skin. Gina leans in, eyebrows raised. Quick cuts between their faces.",
+        "dialogue": [
+          {
+            "speaker": "benny",
+            "line": "Forty-one deliveries. Every one went to the same hidden trust."
+          },
+          {
+            "speaker": "gina",
+            "line": "Pete, darling, you're sweating. Pineapples don't sweat."
+          }
+        ]
+      },
+      {
+        "location": "a police interrogation room with a one-way mirror",
+        "characters": [
+          "pete",
+          "benny",
+          "ava"
+        ],
+        "visual": "Pete's calm finally breaks: he stands and slams both fists on the table, the chair crashing back. Benny flinches. Behind them the door swings open and Ava steps in, trench coat and sunglasses, calm smile, leather gloves clicking together.",
+        "dialogue": [
+          {
+            "speaker": "pete",
+            "line": "That trust is dead! Nobody knows it exists!"
+          },
+          {
+            "speaker": "ava",
+            "line": "She's alive, Pete. She's the one who told Benny to talk."
+          }
+        ]
+      },
+      {
+        "location": "a police interrogation room with a one-way mirror",
+        "characters": [
+          "ava",
+          "pete",
+          "benny"
+        ],
+        "visual": "Ava steps aside. In the doorway, backlit and elegant, stands Manny's mother, an older mango-headed woman in a sharp cream coat, holding the golden key. Pete stumbles backward, face drained of color. Slow dramatic push-in on Pete's shaking face as the one-way mirror reflects all of them.",
+        "dialogue": [
+          {
+            "speaker": "ava",
+            "line": "I never worked for the city. I work for her."
+          },
+          {
+            "speaker": "pete",
+            "line": "Margo... you were supposed to be locked away forever."
+          }
+        ]
+      }
+    ],
+    "video_file": "outputs/2026-12-28-1/short.mp4",
+    "date": "2026-12-28",
+    "video_id": "wUfQOeoDKO8"
   }
 ]
