@@ -1634,5 +1634,101 @@
     "video_file": "outputs/2026-12-28-1/short.mp4",
     "date": "2026-12-28",
     "video_id": "wUfQOeoDKO8"
+  },
+  {
+    "arc_id": "sasha-fake-patient",
+    "arc_title": "The Influencer Who Faked It",
+    "part": 1,
+    "parts_total": 2,
+    "format": "karma: the arrogant character instantly gets what they deserve",
+    "title": "She Faked Being Sick for Millions, Then the Results Came (Part 1)",
+    "description": "Sasha Strawberry fakes a deadly illness for four million dollars in donations, and one envelope changes everything. Would you forgive her if the illness turned out to be real?",
+    "hashtags": [
+      "#shorts",
+      "#peelstreet",
+      "#karma",
+      "#drama",
+      "#plottwist",
+      "#animation"
+    ],
+    "summary": "Sasha livestreams from a hospital corridor, faking an illness to collect four million dollars in donations. Manny threatens to expose her and Lola threatens to sue, but Sasha laughs both off until Ava arrives with a real scan showing Sasha is actually sick.",
+    "next_part_hook": "What does Sasha's real scan show, who ordered the test behind her back, and will her ten million followers believe her now?",
+    "scenes": [
+      {
+        "location": "a hospital corridor with harsh fluorescent light",
+        "characters": [
+          "sasha"
+        ],
+        "visual": "Close-up on Sasha in a pink designer hospital robe, sitting in a wheelchair under flickering fluorescent lights. Her phone is held up filming, the live-donation counter glowing on its screen. She switches from a tearful face to a greedy smirk the moment she lowers the phone. Slow push-in on her face.",
+        "dialogue": [
+          {
+            "speaker": "sasha",
+            "line": "Four million donated to my fake illness. I'm not even sick!"
+          },
+          {
+            "speaker": "sasha",
+            "line": "Cry harder, Sasha. Ten million are watching."
+          }
+        ]
+      },
+      {
+        "location": "a hospital corridor with harsh fluorescent light",
+        "characters": [
+          "sasha",
+          "manny"
+        ],
+        "visual": "Manny strides down the corridor in his open black silk shirt, gold chain swinging, and stops in front of Sasha's wheelchair. He smirks and lifts an eyebrow. Sasha snaps her phone toward him and hisses. Over-the-shoulder shot between the two.",
+        "dialogue": [
+          {
+            "speaker": "manny",
+            "line": "Faking a deadly illness for cash? Even I have standards."
+          },
+          {
+            "speaker": "sasha",
+            "line": "Say one word, Manny, and I stream your face to ten million."
+          }
+        ]
+      },
+      {
+        "location": "a hospital corridor with harsh fluorescent light",
+        "characters": [
+          "sasha",
+          "manny",
+          "lola"
+        ],
+        "visual": "Lola's heels click as she enters from the end of the corridor, white blazer sharp, holding a thick folder. Manny steps aside. Sasha leans back in the wheelchair and laughs with her sunglasses on her head. Lola slaps the folder onto Sasha's lap. Tense triangle framing.",
+        "dialogue": [
+          {
+            "speaker": "lola",
+            "line": "I represent your donors. Fraud, four million, ten million witnesses."
+          },
+          {
+            "speaker": "sasha",
+            "line": "Sue me. The world loves a sick girl."
+          }
+        ]
+      },
+      {
+        "location": "a hospital corridor with harsh fluorescent light",
+        "characters": [
+          "sasha",
+          "ava"
+        ],
+        "visual": "The lights flicker. Ava appears from the shadows in her black trench coat, sunglasses and leather gloves, and calmly holds out a sealed medical envelope. Sasha's smirk falls, her phone slips in her hand, and her eyes go wide. Slow zoom on her shaking face as the live counter keeps climbing.",
+        "dialogue": [
+          {
+            "speaker": "ava",
+            "line": "This scan is real, Sasha. Your illness isn't fake anymore."
+          },
+          {
+            "speaker": "sasha",
+            "line": "That's impossible. I never even took a test!"
+          }
+        ]
+      }
+    ],
+    "video_file": "outputs/2026-12-30-1/short.mp4",
+    "date": "2026-12-30",
+    "video_id": "28UQ3qEj1lA"
   }
 ]
