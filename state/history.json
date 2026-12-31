@@ -1730,5 +1730,103 @@
     "video_file": "outputs/2026-12-30-1/short.mp4",
     "date": "2026-12-30",
     "video_id": "28UQ3qEj1lA"
+  },
+  {
+    "arc_id": "sasha-fake-patient",
+    "arc_title": "The Influencer Who Faked It",
+    "part": 2,
+    "parts_total": 2,
+    "format": "karma: the arrogant character instantly gets what they deserve",
+    "title": "Sasha Faked Being Sick, Then The Scan Came Back (Part 2)",
+    "description": "Sasha faked an illness for four million dollars, and now Ava's scan says she's really sick. But who ordered the test, and what does the last line of the report mean? Would you believe Sasha now?",
+    "hashtags": [
+      "#shorts",
+      "#peelstreet",
+      "#drama",
+      "#karma",
+      "#plottwist",
+      "#animatedseries"
+    ],
+    "summary": "Ava reads Sasha's real scan, which shows a condition that needs treatment, and Sasha begs her followers to believe her while they mock her live. Manny's mother reveals she ordered the test because Sasha's donation fund was being siphoned, and the final page shows the doctor's signature is Gina's.",
+    "next_part_hook": "",
+    "scenes": [
+      {
+        "location": "a hospital corridor with harsh fluorescent light",
+        "characters": [
+          "sasha",
+          "ava",
+          "manny"
+        ],
+        "visual": "Close-up on Sasha's strawberry face, her phone livestream still glowing in her hand, the smirk draining away. Ava stands in front of her holding a glowing scan against the light, calm behind her sunglasses. Manny and the corridor blur behind them as the camera pushes in slowly.",
+        "dialogue": [
+          {
+            "speaker": "ava",
+            "line": "You faked a disease, Sasha. The scan found a real one."
+          },
+          {
+            "speaker": "sasha",
+            "line": "That's fake! Turn it off! Somebody turn off my phone!"
+          }
+        ]
+      },
+      {
+        "location": "a hospital corridor with harsh fluorescent light",
+        "characters": [
+          "sasha",
+          "manny"
+        ],
+        "visual": "Sasha holds her phone at arm's length, comment bubbles of laughing reactions reflecting in her designer sunglasses. Manny leans on the wall with his arms crossed, smirking and enjoying it. Sasha's voice cracks as she turns the camera to her own trembling face.",
+        "dialogue": [
+          {
+            "speaker": "sasha",
+            "line": "Ten million of you. Please. This time, I'm telling the truth."
+          },
+          {
+            "speaker": "manny",
+            "line": "Sweetheart, even your tears have a sponsor."
+          }
+        ]
+      },
+      {
+        "location": "a hospital corridor with harsh fluorescent light",
+        "characters": [
+          "sasha",
+          "ava",
+          "manny"
+        ],
+        "visual": "The elevator doors slide open and Manny's mother steps out in an elegant coat, flanked by two doctors. The corridor goes silent. Manny's smirk collapses. Sasha lowers her phone, staring. Ava gives a slight nod without turning around.",
+        "dialogue": [
+          {
+            "speaker": "ava",
+            "line": "She ordered your scan, Sasha. Your fund was being drained."
+          },
+          {
+            "speaker": "manny",
+            "line": "Mother? You're protecting her? She's a fraud!"
+          }
+        ]
+      },
+      {
+        "location": "a hospital corridor with harsh fluorescent light",
+        "characters": [
+          "sasha",
+          "ava"
+        ],
+        "visual": "Ava turns the last page of the report toward the camera. Sasha reads it, and her eyes widen in horror. Her phone slips from her hand and lands face-up, still streaming. Extreme close-up on the glossy doctor's signature, then a slow push-in on Sasha's frozen face.",
+        "dialogue": [
+          {
+            "speaker": "sasha",
+            "line": "That signature... Gina Grape? Gina is my doctor?"
+          },
+          {
+            "speaker": "ava",
+            "line": "Gina has been treating you for a year. Ask what she was prescribing."
+          }
+        ]
+      }
+    ],
+    "video_file": "outputs/2026-12-31-1/short.mp4",
+    "date": "2026-12-31",
+    "video_id": "D2nVoEXWE44"
   }
 ]
