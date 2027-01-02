@@ -1,5 +1,5 @@
 {
-  "at": "2027-01-02T11:39:34-05:00",
-  "status": "partial",
-  "detail": "- Episode 1 failed: Clip failed: OpenRouter /videos 402: {\"error\":{\"message\":\"This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.\",\"code\":402,\"metadata\":{\"reason\":\"in_flight_budget_exhausted\",\"limit_source\":\"openrouter_in_flight_budget\",\"remedy_hint\":\"Retry after your in-flight requests settle (see the Retry-After header). Adding credits at https://openrouter.ai/settings/credits raises your in-flight budget, up to a capped ceiling.\",\"headers\":{\"Retry-After\":\"120\n\nMonth spend: 2.37 $ / 65.0 $"
+  "at": "2027-01-02T13:37:38-05:00",
+  "status": "ok",
+  "detail": "- Budget: Not enough budget left for an episode (~1.79 $)\n\nMonth spend: 2.37 $ / 65.0 $"
 }
